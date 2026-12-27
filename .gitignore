@@ -1,0 +1,26 @@
+# Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/build/
+web/*.tsbuildinfo
+web/next-env.d.ts
+
+# Variables de entorno 
+.env
+.env.*
+!.env.example
+!web/.env.example
+
+# Datos persistentes locales de PostgreSQL
+docker/pgdata/
+
+# Python y ETL
+etl/__pycache__/
+etl/*.pyc
+.venv/
+
+etl/*.xlsx
+
+# Sistema / editor
+.DS_Store 

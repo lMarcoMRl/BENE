@@ -1,0 +1,35 @@
+id_factor,codigo,nombre_factor,tipo,pregunta_sugerida
+1,tabaquismo,Tabaquismo / vapeo,habito,"¿Fuma actualmente, ha fumado >=100 cigarrillos o usa vapeadores?"
+2,diabetes,Diabetes mellitus,comorbilidad,¿Tiene diagnóstico de diabetes o prediabetes?
+3,hipertension,Hipertensión arterial,comorbilidad,¿Tiene diagnóstico de hipertensión arterial?
+4,obesidad_sobrepeso,Sobrepeso u obesidad,comorbilidad,"¿Tiene sobrepeso, obesidad o IMC >= 25 (o percentil >=85 en menores)?"
+5,sindrome_metabolico,Síndrome metabólico / dislipidemia,comorbilidad,"¿Presenta síndrome metabólico, colesterol o triglicéridos elevados?"
+6,alcoholismo,Consumo de alcohol,habito,¿Consume bebidas alcohólicas con frecuencia o en exceso?
+7,antecedente_fam_ccr,Antecedente familiar de cáncer colorrectal o pólipos,antecedente_familiar,¿Tiene familiares de 1.er grado con cáncer colorrectal o adenomas avanzados?
+8,antecedente_fam_cv,Antecedente familiar de enfermedad cardiovascular prematura,antecedente_familiar,¿Tiene familiares con enfermedad cardíaca temprana?
+9,antecedente_fam_cancer,"Antecedente familiar de cáncer (mama, ovario, próstata, gástrico)",antecedente_familiar,"¿Tiene familiares directos con cáncer de mama, ovario, próstata o gástrico?"
+10,antecedente_fam_aneurisma,Antecedente familiar de aneurisma intracraneal,antecedente_familiar,¿Tiene 2 o más familiares de 1.er grado con aneurisma cerebral?
+11,erge_cronica,ERGE crónica (>5 años),comorbilidad,¿Padece reflujo gastroesofágico crónico desde hace más de 5 años?
+12,piel_clara_uv,Fototipo claro / exposición solar intensa,fenotipo_exposicion,¿Tiene piel clara o exposición frecuente a radiación UV?
+13,exposicion_ruido,Exposición a ruido intenso,ocupacional,"¿Se expone frecuentemente a ruido elevado (trabajo, música, audífonos)?"
+14,exposicion_ocupacional_pulmon,"Exposición ocupacional a polvos, asbesto, sílice o biomasa",ocupacional,"¿Trabaja o vive expuesto a polvos, sílice, asbesto, radón o humo de biomasa?"
+15,exposicion_plomo,Riesgo de exposición a plomo,ocupacional,¿Existe riesgo de exposición ambiental o doméstica a plomo?
+16,cirugia_electiva,Cirugía electiva o anestesia programada,evento_clinico,¿Tiene programada una cirugía electiva o procedimiento con anestesia?
+17,embarazo_actual,Embarazo actual,estado_reproductivo,¿Está actualmente embarazada?
+18,rol_cuidador,Rol de cuidador de dependiente,social,¿Actúa como cuidador principal de un familiar o persona dependiente?
+19,deporte_trabajo_fisico,Deporte intenso o trabajo manual repetitivo,habito,¿Realiza deporte de alta exigencia o trabajo físico/manual repetitivo?
+20,riesgo_fractura_osteoporosis,Factores de riesgo de osteoporosis / fractura,comorbilidad,"¿Tiene menopausia temprana, uso de corticoides o fracturas previas por fragilidad?"
+21,menstruacion_abundante,Menstruación abundante / edad fértil con riesgo de anemia,estado_reproductivo,¿Presenta menstruaciones abundantes o síntomas sugestivos de anemia?
+22,nueva_pareja_sexual,Nuevas parejas sexuales / factores de ITS,habito,¿Ha tenido nuevas parejas sexuales o factores de riesgo de ITS?
+23,adpkd,Enfermedad poliquística renal (ADPKD),antecedente_familiar,¿Tiene diagnóstico o antecedente de enfermedad poliquística renal autosómica dominante?
+24,sindrome_hereditario_tumor,Síndrome tumoral hereditario (NF1/NF2/VHL),antecedente_familiar,¿Tiene diagnóstico o sospecha de Neurofibromatosis 1/2 o Von Hippel-Lindau?
+25,ulcera_anemia_inexplicada,Úlcera péptica o anemia ferropénica inexplicada,comorbilidad,"¿Ha tenido úlcera péptica, trombocitopenia inmune o anemia por hierro inexplicada?"
+26,sintomas_respiratorios_asma,"Síntomas respiratorios (tos, sibilancias, disnea)",sintoma,"¿Presenta tos persistente, silbidos en el pecho o falta de aire?"
+27,sintomas_atm,Síntomas de articulación temporomandibular (ATM),sintoma,"¿Siente dolor, chasquidos o bloqueo en la mandíbula?"
+28,lesion_oral,Lesión o úlcera oral persistente,sintoma,"¿Tiene alguna llaga, mancha o bulto persistente en la boca?"
+29,trauma_agudo,Traumatismo reciente,evento_clinico,¿Sufrió una lesión o traumatismo reciente?
+30,riesgo_caidas,Antecedente de caídas o alteración de marcha,sintoma,¿Ha sufrido caídas recientes o nota inestabilidad al caminar?
+31,ascendencia_africana,Ascendencia africana (riesgo prostático),demografico,¿Tiene ascendencia africana?
+32,inmunosupresion_zona_endemica,Inmunosupresión o procedencia de zona endémica VHB,comorbilidad,¿Tiene inmunosupresión o nació/vivió en zona de alta prevalencia de hepatitis B?
+33,sexo_masculino_barrett,Sexo masculino (factor de riesgo en Barrett),demografico,¿Su sexo biológico es masculino?
+34,busqueda_embarazo,Búsqueda de embarazo / preconcepción,estado_reproductivo,¿Planea buscar embarazo en los próximos meses?

@@ -1,0 +1,432 @@
+id_regla,id_estudio,id_especialidad,contexto_clinico,estado_recomendacion,etapa_texto,edad_min_meses,edad_max_meses,sexo_aplica,poblacion_objetivo,frecuencia_texto,intervalo_meses,que_no_hacer,evidencia_guia,notas_origen,es_unica_vez
+1,1,2,pediatrico,recomendado,Recién Nacido | (Primeros días),0,1,todos,,,,,Control pediátrico,Hoja 2!R3,false
+2,2,2,pediatrico,recomendado,Recién Nacido | (Primeros días),0,1,todos,,,,,Control pediátrico,Hoja 2!R4,false
+3,3,2,pediatrico,recomendado,Recién Nacido | (Primeros días),0,1,todos,,,,,Control pediátrico,Hoja 2!R5,false
+4,4,2,pediatrico,recomendado,Lactante | (1 a 12 meses),1,12,todos,,,,,Control pediátrico,Hoja 2!R6,false
+5,5,2,pediatrico,recomendado,Lactante | (1 a 12 meses),1,12,todos,,,,,Control pediátrico,Hoja 2!R8,false
+6,6,2,pediatrico,recomendado,Niñez Temprana | (1 a 4 años),12,59,todos,,,,,Control pediátrico,Hoja 2!R9,false
+7,7,2,pediatrico,recomendado,Niñez Temprana | (1 a 4 años),12,59,todos,,,,,Control pediátrico,Hoja 2!R11,false
+8,8,2,pediatrico,recomendado,Niñez Temprana | (1 a 4 años),12,59,todos,,,,,Control pediátrico,Hoja 2!R12,false
+9,9,2,pediatrico,recomendado,Niñez Temprana | (1 a 4 años),12,59,todos,,,,,Control pediátrico,Hoja 2!R13,false
+10,10,2,pediatrico,recomendado,Niñez Temprana | (1 a 4 años),12,59,todos,,,,,Control pediátrico,Hoja 2!R14,false
+11,11,2,pediatrico,recomendado,Edad Escolar | (5 a 10 años),60,131,todos,,,,,Control pediátrico,Hoja 2!R16,false
+12,6,2,pediatrico,recomendado,Edad Escolar | (5 a 10 años),60,131,todos,,,,,Control pediátrico,Hoja 2!R17,false
+13,12,2,pediatrico,recomendado,Edad Escolar | (5 a 10 años),60,131,todos,,,,,Control pediátrico,Hoja 2!R18,false
+14,13,2,pediatrico,recomendado,Adolescencia | (11 a 18 años),132,227,todos,,,,,Control pediátrico,Hoja 2!R19,false
+15,14,2,pediatrico,recomendado,Adolescencia | (11 a 18 años),132,227,todos,,,,,Control pediátrico,Hoja 2!R20,false
+16,15,2,pediatrico,recomendado,Adolescencia | (11 a 18 años),132,227,mujer,,,,,Control pediátrico,Hoja 2!R21,false
+17,16,3,tamizaje_general,recomendado,Recién Nacido | (Al nacer o 1er mes),0,1,todos,,,,,,Hoja 3!R3,false
+18,17,3,tamizaje_general,recomendado,Bebés y Lactantes | (6 a 12 meses),6,12,todos,,,,,,Hoja 3!R4,false
+19,6,3,tamizaje_general,recomendado,Niñez Temprana | (3 a 5 años),36,71,todos,,,,,,Hoja 3!R5,false
+20,6,3,tamizaje_general,recomendado,Adultos Jóvenes | (20 a 39 años),240,479,todos,,,,,,Hoja 3!R6,false
+21,18,3,tamizaje_general,recomendado,Adultos Medios | (40 a 59 años),480,719,todos,,,,,,Hoja 3!R7,false
+22,19,3,tamizaje_general,recomendado,Adultos Mayores | (60 años en adelante),720,,todos,,,,,,Hoja 3!R8,false
+23,20,3,tamizaje_general,recomendado,Población de Riesgo | (Cualquier edad con Diabetes),,,todos,Pacientes con diabetes,,,,,Hoja 3!R9,false
+24,21,4,tamizaje_general,recomendado,Recién Nacido | (0 a 6 meses),0,6,todos,,,,,,Hoja 4 - Traumatologia!R3,false
+25,12,4,tamizaje_general,recomendado,Niñez y Escoliosis | (9 a 14 años),108,179,todos,,,,,,Hoja 4 - Traumatologia!R4,false
+26,22,4,tamizaje_general,recomendado,Niñez y Escoliosis | (9 a 14 años),108,179,todos,,,,,,Hoja 4 - Traumatologia!R5,false
+27,23,4,tamizaje_general,recomendado,Adulto Joven | (20 a 49 años),240,599,todos,,,,,,Hoja 4 - Traumatologia!R6,false
+28,24,4,tamizaje_general,recomendado,Mujeres >= 65 años,780,,mujer,,,,,,Hoja 4 - Traumatologia!R7,false
+29,24,4,tamizaje_general,recomendado,Hombres >= 70 años,840,,hombre,,,,,,Hoja 4 - Traumatologia!R7,false
+30,25,4,tamizaje_general,recomendado,Adulto Mayor | (Mujeres >65 años / Hombres >70 años),780,,todos,,,,,,Hoja 4 - Traumatologia!R8,false
+31,26,4,tamizaje_general,recomendado,Población en General | (Ante traumatismos),,,todos,,,,,,Hoja 4 - Traumatologia!R9,false
+32,27,5,tamizaje_general,recomendado,Desde los 18 años,216,,todos,Toda la población adulta,Al menos 1 vez al año (más frecuente si PA elevada o factores de riesgo),12,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R3,false
+33,13,5,tamizaje_general,recomendado,Desde los 20 años,240,,todos,Todos los adultos,Cada 4-6 años si el riesgo es bajo; antes si existen factores de riesgo,60,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R4,false
+34,28,5,tamizaje_general,recomendado,Desde los 35 años,420,,todos,Adultos con sobrepeso/obesidad o factores de riesgo; considerar tamizaje universal,Cada 3 años si es normal,36,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R5,false
+35,4,5,tamizaje_general,recomendado,Desde los 18 años,216,,todos,Todos,En cada consulta o al menos anual,12,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R6,false
+36,29,5,tamizaje_general,recomendado,Desde los 18 años,216,,todos,Todos,En cada consulta,,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R7,false
+37,30,5,tamizaje_general,recomendado,Entre 30-79 años,360,959,todos,Adultos sin enfermedad cardiovascular,Cada 4-6 años o cuando cambien los factores de riesgo,60,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R8,false
+38,31,5,tamizaje_general,no_recomendado,No recomendado como tamizaje rutinario,,,todos,Personas asintomáticas de bajo riesgo,No aplica,,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R9,false
+39,32,5,tamizaje_general,no_recomendado,No recomendado,,,todos,Personas sanas sin síntomas,No aplica,,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R10,false
+40,33,5,tamizaje_general,no_recomendado,No recomendada,,,todos,Adultos asintomáticos de bajo riesgo,No aplica,,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R11,false
+41,34,5,tamizaje_general,individualizar,Generalmente 40-75 años,480,911,todos,Riesgo cardiovascular intermedio o cuando exista duda sobre iniciar estatinas,Individualizar; no es un estudio rutinario,,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R12,false
+42,35,5,tamizaje_general,recomendado,Adultos (preferentemente desde los 18-20 años),216,,todos,"Al menos una vez en la vida, especialmente si hay antecedente familiar de enfermedad cardiovascular prematura","Una sola determinación, salvo indicación específica",,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R13,true
+43,36,5,tamizaje_general,individualizar,Individualizar,,,todos,"Personas con hipertrigliceridemia, obesidad, diabetes o riesgo cardiovascular elevado",Según criterio clínico,,,Guías preventivas cardiovasculares,Hoja 5 - Cardiología!R14,false
+44,37,6,tamizaje_general,recomendado,45 años,540,,todos,Adultos con riesgo promedio,FIT anual; prueba ADN fecal cada 1-3 años; colonoscopia cada 10 años,120,,"USPSTF, ACG, AGA (AccessMedicine)",Hoja 6 - Gastroenterología!R3,false
+45,38,6,tamizaje_general,individualizar,40 años o 10 años antes del caso índice,480,,todos,Personas con familiar de primer grado con cáncer colorrectal o adenoma avanzado,Cada 5 años (según riesgo y hallazgos),60,,"ACG, AGA (AccessMedicine)",Hoja 6 - Gastroenterología!R4,false
+46,39,6,tamizaje_general,recomendado,18-79 años,216,959,todos,Todos los adultos,Una vez en la vida (repetir si persisten factores de riesgo),,,USPSTF (AccessMedicine),Hoja 6 - Gastroenterología!R5,true
+47,40,6,tamizaje_general,individualizar,Individualizar,,,todos,"Personas con factores de riesgo (procedencia de zonas endémicas, inmunosupresión, embarazo, etc.)",Según riesgo,,,"USPSTF, CDC (AccessMedicine)",Hoja 6 - Gastroenterología!R6,false
+48,28,6,tamizaje_general,individualizar,Desde el diagnóstico del factor de riesgo,,,todos,"Personas con obesidad, diabetes tipo 2 o síndrome metabólico",Cada 1-3 años según riesgo,24,,AGA (American Gastroenterological Association),Hoja 6 - Gastroenterología!R7,false
+49,41,6,tamizaje_general,individualizar,Individualizar,,,todos,"No se recomienda en población general; sí en pacientes con úlcera péptica, anemia por deficiencia de hierro inexplicada, trombocitopenia inmune o antecedente familiar de cáncer gástrico en poblaciones de alto riesgo",Según indicación clínica,,,"ACG, Consenso Maastricht VI (Bioinfo Nacional)",Hoja 6 - Gastroenterología!R8,false
+50,42,6,tamizaje_general,recomendado,Generalmente >50 años,612,,todos,"Personas con ERGE crónica (>5 años) y múltiples factores de riesgo (hombre, >50 años, obesidad central, tabaquismo, antecedente familiar)",Una sola evaluación inicial; seguimiento según hallazgos,,,ACG (PMC),Hoja 6 - Gastroenterología!R9,true
+51,43,7,tamizaje_general,recomendado,"50 años (45 años si alto riesgo: antecedente familiar, ascendencia africana, mutaciones BRCA2)",600,,hombre,Hombres con riesgo promedio,Cada 2-4 años según PSA y riesgo,36,,"AUA, NCCN; la USPSTF recomienda decisión individual entre los 55-69 años. (AAFP)",Hoja 7 - UROLOGÍA!R3,false
+52,44,7,tamizaje_general,individualizar,Individualizar; generalmente junto con la evaluación por PSA,,,hombre,Hombres con riesgo de cáncer prostático,Según criterio clínico,,,"AUA, EAU. (AAFP)",Hoja 7 - UROLOGÍA!R4,false
+53,45,7,tamizaje_general,recomendado,≥50 años,600,,hombre,Hombres adultos,En consultas periódicas,,,AUA.,Hoja 7 - UROLOGÍA!R5,false
+54,46,7,tamizaje_general,recomendado,Desde el diagnóstico del factor de riesgo,,,todos,"Personas con hipertensión, diabetes o factores de riesgo renal",Anual,12,,KDIGO y guías de medicina interna. (AAFP),Hoja 7 - UROLOGÍA!R6,false
+55,47,7,tamizaje_general,recomendado,Desde el diagnóstico,,,todos,"Pacientes con diabetes, hipertensión o enfermedad renal",Anual,12,,KDIGO. (AAFP),Hoja 7 - UROLOGÍA!R7,false
+56,48,7,reproductivo,recomendado,Primer control prenatal (12-16 semanas o primera consulta),,,mujer,Solo embarazadas,Una vez por embarazo,,,USPSTF. (USPSTF),Hoja 7 - UROLOGÍA!R8,true
+57,49,8,tamizaje_general,recomendado,Mujeres de 21 a 65 años,252,791,con_cervix,Mujeres de 21 a 65 años,,,,USPSTF / ASCCP (2020-2024): Citología sola cada 3 años (21-29 años); prueba de VPH primaria o co-test cada 5 años (30-65 años).,Hoja 8 - Anatomía Patologica!R3,false
+58,50,8,tamizaje_general,recomendado,Adultos asintomáticos de 45 a 75 años,540,911,todos,Adultos asintomáticos de 45 a 75 años,,,,USPSTF / ACP / NCCN (2023-2024): Recomendación Grado A de tamizaje inicial a partir de los 45-50 años.,Hoja 8 - Anatomía Patologica!R4,false
+59,51,8,tamizaje_general,recomendado,Pacientes asintomáticos a los que se les reseca un primer pólipo/adenoma o con antecedente familiar,,,todos,Pacientes asintomáticos a los que se les reseca un primer pólipo/adenoma o con antecedente familiar,,,,CAP / NCCN Guidelines (2023-2025): Cribado universal mediante IHC de proteínas MMR en tejido resecado.,Hoja 8 - Anatomía Patologica!R5,false
+60,52,8,tamizaje_general,recomendado,"Adultos con piel con fototipo claro, nevus atípicos o tamizaje de cuerpo completo",,,todos,"Adultos con piel con fototipo claro, nevus atípicos o tamizaje de cuerpo completo",,,,AAD / NCCN (2024): Evaluación histopatológica para determinar el índice de Breslow y márgenes quirúrgicos tempranos.,Hoja 8 - Anatomía Patologica!R6,false
+61,53,8,tamizaje_general,recomendado,Pacientes asintomáticos con hallazgo incidental de nódulo tiroideo o mamario (por US/Mastografía),,,todos,Pacientes asintomáticos con hallazgo incidental de nódulo tiroideo o mamario (por US/Mastografía),,,,ATA / CAP Guidelines (2023-2025): Aplicación obligatoria del Sistema Bethesda para citopatología tiroidea.,Hoja 8 - Anatomía Patologica!R7,false
+62,54,8,tamizaje_general,recomendado,"Adultos asintomáticos con fuerte historia familiar de cáncer (mamas, ovarios, colon)",,,todos,"Adultos asintomáticos con fuerte historia familiar de cáncer (mamas, ovarios, colon)",,,,NCCN Guidelines for Genetic/Familial High-Risk Assessment (2024): Pruebas moleculares informativas presintomáticas.,Hoja 8 - Anatomía Patologica!R8,false
+63,55,9,preoperatorio,recomendado,A todo paciente sano antes de una anestesia general o sedación profunda.,,,todos,A todo paciente sano antes de una anestesia general o sedación profunda.,Preoperatorio,,,Guías ASA / ESAIC para Manejo de la Vía Aérea Difícil (2022-2025): Examen físico obligatorio en el 100% de las valoraciones preanestésicas.,Hoja 9 - Anestesióloga!R3,false
+64,56,9,preoperatorio,recomendado,Mujeres en edad fértil asintomáticas antes de cualquier procedimiento anestésico.,,,mujer,Mujeres en edad fértil asintomáticas antes de cualquier procedimiento anestésico.,Preoperatorio,,,"ASA Practice Advisory for Preanesthesia Evaluation (2023): Recomendada de rutina en mujeres en edad fértil, previa información y consentimiento.",Hoja 9 - Anestesióloga!R4,false
+65,57,9,preoperatorio,recomendado,Pacientes adultos sanos antes de someterse a cirugía con anestesia o sedación. (Obesos y fumadores),,,todos,Pacientes adultos sanos antes de someterse a cirugía con anestesia o sedación. (Obesos y fumadores),Preoperatorio,,,ASA Guidelines for Perioperative Management of Patients with OSA (2023): Herramienta de cribado preventivo recomendada de rutina.,Hoja 9 - Anestesióloga!R5,false
+66,58,9,preoperatorio,recomendado,Todos los pacientes sanos programados para procedimientos electivos.,,,todos,Todos los pacientes sanos programados para procedimientos electivos.,Preoperatorio,,,"Guías de Ayuno Perioperatorio ASA (2023) / ESAIC (2022): Autorizan líquidos claros hasta 2 horas antes de la cirugía (té, café negro, agua) para optimizar la hidratación.",Hoja 9 - Anestesióloga!R6,false
+67,59,9,preoperatorio,recomendado,Todo paciente sin intervenciones quirúrgicas previas.,,,todos,Todo paciente sin intervenciones quirúrgicas previas.,Preoperatorio,,,MHAUS / ESAIC Guidelines (2024): La historia clínica dirigida es el único tamizaje primario preventivo en pacientes asintomáticos.,Hoja 9 - Anestesióloga!R7,false
+68,60,9,preoperatorio,recomendado,Todos los adultos sanos antes de la cirugía. Solo con pacientes con problemas respiratorios y cardiacos.,,,todos,Todos los adultos sanos antes de la cirugía. Solo con pacientes con problemas respiratorios y cardiacos.,Preoperatorio,,,"ACC / AHA / ESAIC Guidelines on Perioperative Cardiovascular Evaluation (2024): Si el paciente logra >4 METs, no se requieren pruebas cardiacas adicionales.",Hoja 9 - Anestesióloga!R8,false
+69,61,10,tamizaje_general,recomendado,Infancia y Adolescencia (0 a 17 años),0,215,todos,,Anual (en el control del niño sano).,12,,SVS / USPSTF / ACC,"Hoja 10 - Angiologia, Cirugía V!R3",false
+70,61,10,tamizaje_general,recomendado,Adultos Jóvenes (18 a 39 años),216,479,todos,,En el chequeo preventivo general.,,,SVS / USPSTF / ACC,"Hoja 10 - Angiologia, Cirugía V!R4",false
+71,27,10,tamizaje_general,recomendado,Adultos de Mediana Edad (40 a 50 años),480,611,todos,,Cada 3 a 5 años.,48,,SVS / USPSTF / ACC,"Hoja 10 - Angiologia, Cirugía V!R5",false
+72,62,10,tamizaje_general,individualizar,Adultos Mayores de Mediana Edad (51 a 64 años),612,779,todos,,"Solo si se reestratifica el riesgo: No se recomienda como tamizaje masivo si no hay tabaquismo ni diabetes, pero se evalúa si surgen síntomas atípicos de marcha.",,,SVS / USPSTF / ACC,"Hoja 10 - Angiologia, Cirugía V!R6",false
+73,63,10,tamizaje_general,recomendado,Adultos Mayores (65 a 75 años),780,911,hombre,,Única vez en la vida: Recomendado en hombres de 65 a 75 años que hayan fumado alguna vez (≥100 cigarrillos en su vida). | En hombres no fumadores: Decisión clínica compartida. | En mujeres no fumadoras: Se desaconseja el tamizaje de rutina.,,,SVS / USPSTF / ACC,"Hoja 10 - Angiologia, Cirugía V!R7",true
+74,64,11,tamizaje_general,individualizar,18–39 años,216,479,todos,18–39 años,En consulta / según indicación,,No solicitar batería preventiva por COMF; No imagen rutinaria,,Hoja 11 - Cirugía Maxilofacial!R3,false
+75,65,11,tamizaje_general,individualizar,40–64 años,480,779,todos,40–64 años,En consulta / según indicación,,,,Hoja 11 - Cirugía Maxilofacial!R4,false
+76,66,11,tamizaje_general,individualizar,≥65 años,780,,todos,≥65 años,En consulta / según indicación,,,,Hoja 11 - Cirugía Maxilofacial!R5,false
+77,67,11,clinico_dirigido,individualizar,Cualquier edad + tabaquismo/alcohol,,,todos,Cualquier edad + tabaquismo/alcohol,En consulta / según indicación,,No imagen de screening,,Hoja 11 - Cirugía Maxilofacial!R6,false
+78,68,11,clinico_dirigido,individualizar,Cualquier edad + lesión oral,,,todos,Cualquier edad + lesión oral,En consulta / según indicación,,No necesariamente,,Hoja 11 - Cirugía Maxilofacial!R7,false
+79,69,11,clinico_dirigido,individualizar,Cualquier edad + síntomas ATM,,,todos,Cualquier edad + síntomas ATM,En consulta / según indicación,,No,,Hoja 11 - Cirugía Maxilofacial!R8,false
+80,70,11,clinico_dirigido,individualizar,Cualquier edad + tercer molar incluido,,,todos,Cualquier edad + tercer molar incluido,En consulta / según indicación,,No rutinario,,Hoja 11 - Cirugía Maxilofacial!R9,false
+81,71,11,clinico_dirigido,individualizar,Cualquier edad + planificación de implante,,,todos,Cualquier edad + planificación de implante,En consulta / según indicación,,,,Hoja 11 - Cirugía Maxilofacial!R10,false
+82,72,11,clinico_dirigido,individualizar,Cualquier edad + cirugía ortognática,,,todos,Cualquier edad + cirugía ortognática,En consulta / según indicación,,,,Hoja 11 - Cirugía Maxilofacial!R11,false
+83,73,11,clinico_dirigido,individualizar,Cualquier edad + trauma,,,todos,Cualquier edad + trauma,En consulta / según indicación,,,,Hoja 11 - Cirugía Maxilofacial!R12,false
+84,37,12,tamizaje_general,recomendado,Adultos de 45 a 75 años,540,911,todos,Adultos de 45 a 75 años,Cada 10 años (si el estudio inicial es completamente normal). | (USPSTF / ASGE / ACS 2021-2026),120,,Cada 10 años (si el estudio inicial es completamente normal). | (USPSTF / ASGE / ACS 2021-2026),Hoja 12 - Cirugia General!R3,false
+85,37,12,tamizaje_general,recomendado,Adultos de 45 a 75 años que rechazan la colonoscopia inicial,540,911,todos,Adultos de 45 a 75 años que rechazan la colonoscopia inicial,Anual. | (USPSTF / ACG),12,,Anual. | (USPSTF / ACG),Hoja 12 - Cirugia General!R4,false
+86,74,12,tamizaje_general,recomendado,Adultos en revisiones de rutina o previa a esfuerzos intensos,,,todos,Adultos en revisiones de rutina o previa a esfuerzos intensos,En cada examen físico anual de rutina. | (European Hernia Society - EHS),12,,En cada examen físico anual de rutina. | (European Hernia Society - EHS),Hoja 12 - Cirugia General!R5,false
+87,75,12,preoperatorio,recomendado,Todo paciente sano programado para un procedimiento quirúrgico electivo,,,todos,Todo paciente sano programado para un procedimiento quirúrgico electivo,En la consulta prequirúrgica electiva. | (ESPEN / ACS NSQIP),,,En la consulta prequirúrgica electiva. | (ESPEN / ACS NSQIP),Hoja 12 - Cirugia General!R6,false
+88,44,12,tamizaje_general,no_recomendado,"NO indicados de rutina en asintomáticos sin sangrado, masa visible o indicación endoscópica.",,,todos,"NO indicados de rutina en asintomáticos sin sangrado, masa visible o indicación endoscópica.",No recomendado como tamizaje masivo de rutina. | (ASCRS Guidelines),,,No recomendado como tamizaje masivo de rutina. | (ASCRS Guidelines),Hoja 12 - Cirugia General!R7,false
+89,76,13,tamizaje_general,individualizar,18–29 años,216,359,todos,,En consulta preventiva / según necesidad,,"Colonoscopia, FIT, sangre oculta, CEA, CA 19-9, TC, anoscopia rutinaria",No existe tamizaje rutinario de CCR en personas asintomáticas de riesgo promedio a estas edades.,Hoja 13 - Coloproctología!R3,false
+90,77,13,tamizaje_general,recomendado,30–39 años,360,479,todos,,Periódica según atención primaria,,Colonoscopia/FIT rutinarios si riesgo promedio,La edad por sí sola no justifica colonoscopia antes de los 45 años.,Hoja 13 - Coloproctología!R4,false
+91,37,13,tamizaje_general,recomendado,40–44 años,480,539,todos,,Periódica,,Tamizaje sistemático si continúa siendo riesgo promedio,"Es una etapa importante para confirmar que realmente sea “riesgo promedio”. Si aparece un factor de riesgo, cambia el algoritmo.",Hoja 13 - Coloproctología!R5,false
+92,37,13,tamizaje_general,recomendado,45–49 años,540,599,todos,,Según prueba,,No hacer simultáneamente múltiples pruebas de tamizaje sin indicación,"USPSTF: recomendación B. ACG, ASCRS y ACS también consideran 45 años como edad de inicio.",Hoja 13 - Coloproctología!R6,false
+93,37,13,tamizaje_general,recomendado,50–59 años,600,719,todos,,Según modalidad,,CEA como tamizaje; TC abdominal; PET; colonoscopia anual sin indicación,Es un grupo con fuerte evidencia de beneficio del tamizaje.,Hoja 13 - Coloproctología!R7,false
+94,37,13,tamizaje_general,recomendado,60–69 años,720,839,todos,,Según modalidad,,Marcadores tumorales o estudios radiológicos como sustituto del tamizaje,Mantener adherencia al programa es más importante que realizar múltiples pruebas.,Hoja 13 - Coloproctología!R8,false
+95,37,13,tamizaje_general,individualizar,70–75 años,840,911,todos,,Según modalidad,,Suspender automáticamente por edad cronológica,USPSTF mantiene recomendación fuerte hasta los 75 años. ACS recomienda continuar si buena salud y expectativa de vida >10 años.,Hoja 13 - Coloproctología!R9,false
+96,37,13,tamizaje_general,individualizar,76–80 años,912,971,todos,,Individualizar,,Tamizaje automático por edad,"Considerar salud global, expectativa de vida, comorbilidad, preferencias y si previamente fue tamizado. El beneficio neto poblacional es pequeño.",Hoja 13 - Coloproctología!R10,false
+97,78,13,tamizaje_general,individualizar,81–85 años,972,1031,todos,,Individualizada,,Tamizaje rutinario indiscriminado,El beneficio suele ser bajo frente a riesgos y carga del procedimiento.,Hoja 13 - Coloproctología!R11,false
+98,37,13,tamizaje_general,no_recomendado,>85 años,1032,,todos,,,,Colonoscopia/FIT de rutina,ACS recomienda suspender el tamizaje después de los 85 años.,Hoja 13 - Coloproctología!R12,false
+99,79,14,tamizaje_general,recomendado,0–5 meses,0,5,todos,,Siempre,,No se requiere revisión dermatológica preventiva de cuerpo completo en ausencia de lesiones.,Recomendado como prevención primaria,Hoja 14 - Dermatologia!R3,false
+100,79,14,tamizaje_general,recomendado,6–11 meses,6,11,todos,,Siempre,,"No dermatoscopia, fotografía corporal ni laboratorio de rutina.",USPSTF: el consejo de fotoprotección forma parte de la prevención desde los 6 meses en niños con piel clara.,Hoja 14 - Dermatologia!R4,false
+101,79,14,tamizaje_general,recomendado,1–5 años,12,71,todos,,Continua,,No screening dermatológico corporal sistemático en niños sanos.,USPSTF B para 6 meses–24 años con piel clara,Hoja 14 - Dermatologia!R5,false
+102,79,14,tamizaje_general,recomendado,6–9 años,72,119,todos,,Continua,,"No biopsias, dermatoscopia o fotografía corporal de rutina.",Prevención primaria,Hoja 14 - Dermatologia!R6,false
+103,79,14,tamizaje_general,recomendado,10–14 años,120,179,todos,,Continua,,No exploración dermatológica anual obligatoria en población de riesgo promedio.,USPSTF B para población joven con piel clara.,Hoja 14 - Dermatologia!R7,false
+104,79,14,tamizaje_general,recomendado,15–19 años,180,239,todos,,Continua; autoobservación periódica,,No se recomienda una batería de estudios dermatológicos preventivos.,Prevención recomendada; evidencia insuficiente para establecer un intervalo universal de autoexamen.,Hoja 14 - Dermatologia!R8,false
+105,79,14,tamizaje_general,recomendado,20–24 años,240,299,todos,,Autoobservación periódica,,No se recomienda automáticamente una consulta dermatológica anual ni dermatoscopia de todo el cuerpo.,USPSTF B para consejo de fotoprotección en 6 meses–24 años con piel clara.,Hoja 14 - Dermatologia!R9,false
+106,79,14,tamizaje_general,recomendado,25–29 años,300,359,todos,,Continua,,No screening dermatológico universal obligatorio.,USPSTF C para consejo de fotoprotección en adultos >24 años con piel clara; beneficio poblacional pequeño.,Hoja 14 - Dermatologia!R10,false
+107,79,14,tamizaje_general,recomendado,30–39 años,360,479,todos,,Continua,,"No hemograma, vitamina D, marcadores tumorales, dermatoscopia o fotografía corporal de rutina.",Prevención conductual; evidencia insuficiente para establecer screening clínico universal.,Hoja 14 - Dermatologia!R11,false
+108,79,14,tamizaje_general,recomendado,40–49 años,480,599,todos,,Continua,,No existe una edad de inicio universal para “mapeo corporal” en riesgo promedio.,USPSTF I para examen visual clínico sistemático en adultos asintomáticos.,Hoja 14 - Dermatologia!R12,false
+109,79,14,tamizaje_general,recomendado,50–59 años,600,719,todos,,Continua,,"No indicar automáticamente revisión dermatológica anual, dermatoscopia o biopsia de lunares estables.",Screening clínico rutinario: evidencia insuficiente.,Hoja 14 - Dermatologia!R13,false
+110,79,14,tamizaje_general,recomendado,60–69 años,720,839,todos,,Continua,,No estudios de laboratorio o imagen para “descartar” cáncer de piel.,USPSTF I para screening clínico de adultos asintomáticos.,Hoja 14 - Dermatologia!R14,false
+111,80,14,tamizaje_general,individualizar,70–79 años,840,959,todos,,Continua,,No asumir que la edad por sí sola justifica examen dermatológico anual.,No hay evidencia suficiente para screening poblacional sistemático.,Hoja 14 - Dermatologia!R15,false
+112,81,14,tamizaje_general,individualizar,≥80 años,960,,todos,,Según situación clínica,,No screening indiscriminado ni estudios de laboratorio para cáncer cutáneo.,"Individualizar según estado funcional, lesiones y preferencias.",Hoja 14 - Dermatologia!R16,false
+113,1,15,pediatrico,recomendado,Nacimiento–28 días,0,1,todos,Nacimiento–28 días,"Una vez, idealmente entre tercero y quinto día de vida",,"Perfil tiroideo completo, cortisol, insulina, GH o estudios hormonales adicionales si el tamiz es normal","Sí, fundamental",Hoja 15 - Endocrinologia!R3,true
+114,4,15,tamizaje_general,recomendado,1–12 meses,1,12,todos,1–12 meses,En controles pediátricos,,"TSH/T4, glucosa, insulina, vitamina D u hormonas de crecimiento de rutina",Sí,Hoja 15 - Endocrinologia!R4,false
+115,4,15,tamizaje_general,recomendado,1–4 años,12,59,todos,1–4 años,En controles pediátricos,,Panel endocrino rutinario,Sí,Hoja 15 - Endocrinologia!R5,false
+116,4,15,tamizaje_general,recomendado,5 años,60,71,todos,5 años,Periódicamente,,Glucosa/insulina/TSH en niño sano sin factores de riesgo,Sí,Hoja 15 - Endocrinologia!R6,false
+117,4,15,tamizaje_general,recomendado,6–9 años,72,119,todos,6–9 años,Periódicamente,,"Insulina basal, HOMA-IR, cortisol, leptina, adiponectina de rutina",Sí; la USPSTF recomienda identificar IMC elevado desde los 6 años y ofrecer intervención intensiva si existe obesidad.,Hoja 15 - Endocrinologia!R7,false
+118,4,15,tamizaje_general,recomendado,10–12 años,120,155,todos,10–12 años,Periódicamente,,Perfil hormonal puberal en niño con desarrollo normal,Sí,Hoja 15 - Endocrinologia!R8,false
+119,13,15,tamizaje_general,individualizar,9–11 años,108,143,todos,9–11 años,Una medición en esta etapa puede considerarse según guías pediátricas,,"ApoB, Lp(a), genética de hipercolesterolemia en todos los niños",Razonable según guía utilizada. USPSTF 2023 considera insuficiente la evidencia para recomendar a favor/en contra el tamizaje universal; NHLBI/AAP apoyan mediciones universales alrededor de 9–11 años.,Hoja 15 - Endocrinologia!R9,false
+120,28,15,tamizaje_general,individualizar,≥10 años/pubertad,120,,todos,≥10 años/pubertad,Cada ≥3 años si normal,36,CGM para “detectar” diabetes en niños sanos; insulina/HOMA-IR,ADA 2026 recomienda tamizaje basado en riesgo en niños con IMC ≥85.º percentil y factores adicionales.,Hoja 15 - Endocrinologia!R10,false
+121,4,15,tamizaje_general,recomendado,12–16 años,144,203,todos,12–16 años,En controles,,"LH, FSH, testosterona/estradiol en adolescentes con pubertad normal",Sí,Hoja 15 - Endocrinologia!R11,false
+122,13,15,tamizaje_general,individualizar,17–21 años,204,263,todos,17–21 años,Una medición en este intervalo puede considerarse,,Panel hormonal metabólico completo,AAP/NHLBI recomiendan evaluación universal; USPSTF continúa considerando insuficiente la evidencia poblacional.,Hoja 15 - Endocrinologia!R12,false
+123,27,15,tamizaje_general,recomendado,18–24 años,216,299,todos,18–24 años,En consultas preventivas,,Glucosa/HbA1c en adulto joven normopeso y sin factores de riesgo,Sí,Hoja 15 - Endocrinologia!R13,false
+124,4,15,tamizaje_general,recomendado,25–29 años,300,359,todos,25–29 años,Periódica,,"HbA1c, insulina, TSH, vitamina D y hormonas sexuales de rutina",Sí,Hoja 15 - Endocrinologia!R14,false
+125,4,15,tamizaje_general,recomendado,30–34 años,360,419,todos,30–34 años,Periódica,,Panel endocrinológico rutinario,Sí,Hoja 15 - Endocrinologia!R15,false
+126,28,15,tamizaje_general,recomendado,≥35 años,420,,todos,≥35 años,"Si normal, al menos cada 3 años",36,Insulina basal/HOMA-IR como prueba de screening,ADA 2026: comenzar a más tardar a los 35 años incluso sin factores de riesgo.,Hoja 15 - Endocrinologia!R16,false
+127,28,15,tamizaje_general,recomendado,35–39 años,420,479,todos,35–39 años,≥3 años si normal,,CGM en personas sanas para screening,Sí,Hoja 15 - Endocrinologia!R17,false
+128,13,15,tamizaje_general,individualizar,40–49 años,480,599,todos,40–49 años,Diabetes ≥cada 3 años si normal; lípidos según riesgo/guía,36,"Cortisol, insulina, TSH, testosterona, DHEA-S sin indicación",Sí,Hoja 15 - Endocrinologia!R18,false
+129,28,15,tamizaje_general,individualizar,50–59 años,600,719,todos,50–59 años,Diabetes ≥cada 3 años si normal; hueso según riesgo,36,Vitamina D como screening universal,Sí,Hoja 15 - Endocrinologia!R19,false
+130,28,15,tamizaje_general,individualizar,60–64 años,720,779,todos,60–64 años,Individualizar,,DXA universal en hombres o mujeres premenopáusicas sin riesgo,Sí,Hoja 15 - Endocrinologia!R20,false
+131,24,15,tamizaje_general,individualizar,"≥65 años, mujeres",780,,mujer,"≥65 años, mujeres",Individualizar intervalo posterior según resultado,,Marcadores de remodelado óseo como screening poblacional,USPSTF 2025: recomendación B para todas las mujeres ≥65 años.,Hoja 15 - Endocrinologia!R21,false
+132,24,15,tamizaje_general,individualizar,"≥65 años, hombres",780,,hombre,"≥65 años, hombres",Individualizar,,DXA automática por edad en todos los hombres,USPSTF: evidencia insuficiente para recomendar screening universal en hombres.,Hoja 15 - Endocrinologia!R22,false
+133,28,15,tamizaje_general,individualizar,≥65–75 años,780,911,todos,≥65–75 años,Individualizar,,Panel endocrino indiscriminado,"ADA mantiene evaluación metabólica, pero la intensidad debe adaptarse a la situación clínica",Hoja 15 - Endocrinologia!R23,false
+134,82,15,tamizaje_general,individualizar,>75 años,912,,todos,>75 años,Individualizada,,Screening endocrino agresivo en ausencia de beneficio esperado,"La edad biológica, funcionalidad y comorbilidades adquieren mayor importancia",Hoja 15 - Endocrinologia!R24,false
+135,83,15,tamizaje_general,no_recomendado,>75 años,912,,todos,>75 años,,,25-OH-D de rutina,Endocrine Society 2024 recomienda contra el screening rutinario incluso en adultos ≥75 años sanos.,Hoja 15 - Endocrinologia!R25,false
+136,27,16,geriatrico,recomendado,50–59 años,600,719,todos,,Periódica; al menos en atención preventiva,,No MAPA/Holter en persona normotensa sin indicación,Tamizaje cardiovascular preventivo,Hoja 16 - Geriatría!R3,false
+137,4,16,geriatrico,recomendado,50–59 años,600,719,todos,,Periódico,,No panel metabólico indiscriminado,Prevención cardiovascular,Hoja 16 - Geriatría!R4,false
+138,28,16,geriatrico,recomendado,50–59 años,600,719,todos,,Desde 35 años en adultos; intervalo si normal según guía,,Insulina/HOMA-IR rutinarios,Prevención metabólica,Hoja 16 - Geriatría!R5,false
+139,37,16,geriatrico,recomendado,50–59 años,600,719,todos,,Desde 45 años,,"CEA, CT/PET o colonoscopia anual sin indicación",USPSTF B 45–49 y A 50–75,Hoja 16 - Geriatría!R6,false
+140,84,16,geriatrico,recomendado,50–59 años,600,719,mujer,,Bienal (40–74 años),,Ecografía mamaria como sustituto rutinario de mamografía,USPSTF B,Hoja 16 - Geriatría!R7,false
+141,49,16,geriatrico,recomendado,50–59 años,600,719,con_cervix,,Hasta 65 años,,Continuar automáticamente después de 65 con tamizaje adecuado,USPSTF A 21–65,Hoja 16 - Geriatría!R8,false
+142,85,16,geriatrico,recomendado,50–59 años,600,719,todos,,Valoración clínica,,Pruebas sofisticadas de sarcopenia en todos,Importante en transición a geriatría,Hoja 16 - Geriatría!R9,false
+143,86,16,geriatrico,recomendado,60–64 años,720,779,todos,,Periódico,,,,Hoja 16 - Geriatría!R10,false
+144,87,16,geriatrico,recomendado,60–64 años,720,779,todos,,Según esquema,,No retrasar vacunación esperando estudios,CDC/ACIP,Hoja 16 - Geriatría!R11,false
+145,24,16,geriatrico,recomendado,60–64 años,720,779,todos,,Antes de 65 si existen factores de riesgo,,DXA universal en personas de riesgo promedio,USPSTF,Hoja 16 - Geriatría!R12,false
+146,22,16,geriatrico,recomendado,60–64 años,720,779,todos,,Al menos durante valoración preventiva,,Evaluación multifactorial exhaustiva en toda persona de bajo riesgo,Especialmente importante al aproximarse a 65,Hoja 16 - Geriatría!R13,false
+147,88,16,geriatrico,recomendado,65–69 años,780,839,todos,,Al menos anual o según situación clínica,12,Considerar al paciente únicamente por enfermedades crónicas,Pilar de atención geriátrica,Hoja 16 - Geriatría!R14,false
+148,22,16,geriatrico,recomendado,65–69 años,780,839,todos,,Periódico,,Vitamina D como tratamiento universal para prevenir caídas,Si riesgo aumentado -> ejercicio/intervención,Hoja 16 - Geriatría!R15,false
+149,89,16,geriatrico,individualizar,65–69 años,780,839,todos,,Según visita,,"PET, biomarcadores amiloide/tau o RM como screening",USPSTF: evidencia insuficiente para screening universal,Hoja 16 - Geriatría!R16,false
+150,14,16,geriatrico,recomendado,65–69 años,780,839,todos,,Periódico,,Tamizaje de suicidio aislado como prueba rutinaria,USPSTF B para adultos ≥65,Hoja 16 - Geriatría!R17,false
+151,6,16,geriatrico,individualizar,65–69 años,780,839,todos,,Individualizar,,No asumir que una prueba visual universal anual tiene beneficio demostrado,USPSTF: evidencia insuficiente para screening universal de agudeza visual asintomática,Hoja 16 - Geriatría!R18,false
+152,90,16,geriatrico,individualizar,65–69 años,780,839,todos,,Individualizar,,Audiometría obligatoria anual para todos,USPSTF: evidencia insuficiente para screening universal,Hoja 16 - Geriatría!R19,false
+153,24,16,geriatrico,individualizar,65–69 años,780,839,todos,,Una vez como inicio; intervalo posterior individualizado,,DXA universal en hombres asintomáticos,USPSTF 2025 B,Hoja 16 - Geriatría!R20,true
+154,37,16,geriatrico,recomendado,65–69 años,780,839,todos,,Hasta 75 años,,Suspender automáticamente a los 65,USPSTF A,Hoja 16 - Geriatría!R21,false
+155,84,16,geriatrico,recomendado,65–69 años,780,839,mujer,,Hasta 74 años,,Mamografía anual obligatoria,USPSTF B,Hoja 16 - Geriatría!R22,false
+156,49,16,geriatrico,recomendado,65–69 años,780,839,con_cervix,,Según esquema,,Pap después de 65 si screening previo adecuado y riesgo promedio,USPSTF A,Hoja 16 - Geriatría!R23,false
+157,63,16,geriatrico,recomendado,65–69 años,780,839,todos,,Única vez (65–75 años en hombres fumadores),,Ultrasonido abdominal universal,USPSTF B en hombres que fumaron; no corresponde al paciente sin factores de riesgo,Hoja 16 - Geriatría!R24,false
+158,88,16,geriatrico,recomendado,70–74 años,840,899,todos,,Periódica,,Laboratorios amplios sin indicación,Muy importante,Hoja 16 - Geriatría!R25,false
+159,22,16,geriatrico,recomendado,70–74 años,840,899,todos,,Periódica,,Vitamina D exclusivamente para prevenir caídas,USPSTF 2024 B para ejercicio en ≥65 con riesgo aumentado,Hoja 16 - Geriatría!R26,false
+160,24,16,geriatrico,individualizar,70–74 años,840,899,todos,,Individualizar,,Repetir DXA cada año,USPSTF 2025,Hoja 16 - Geriatría!R27,false
+161,87,16,geriatrico,recomendado,70–74 años,840,899,todos,,Según vacuna,,Determinar vacunas mediante serologías innecesarias,CDC/ACIP,Hoja 16 - Geriatría!R28,false
+162,37,16,geriatrico,recomendado,70–74 años,840,899,todos,,Hasta 75,,Colonoscopia rutinaria cada año,USPSTF,Hoja 16 - Geriatría!R29,false
+163,84,16,geriatrico,recomendado,70–74 años,840,899,mujer,,Hasta 74,,Continuar indefinidamente sin individualizar,USPSTF B,Hoja 16 - Geriatría!R30,false
+164,91,16,geriatrico,individualizar,75–79 años,900,959,todos,,Periódico,,Decisiones basadas exclusivamente en edad cronológica,Fundamental para individualizar screening,Hoja 16 - Geriatría!R31,false
+165,37,16,geriatrico,recomendado,75–79 años,900,959,todos,,Individualizar según expectativa y riesgo (76–85 años),,Tamizaje automático,USPSTF C,Hoja 16 - Geriatría!R32,false
+166,84,16,geriatrico,individualizar,75–79 años,900,959,mujer,,Individualizar,,Continuar automáticamente,USPSTF I ≥75,Hoja 16 - Geriatría!R33,false
+167,24,16,geriatrico,individualizar,75–79 años,900,959,todos,,Individualizar,,DXA anual,,Hoja 16 - Geriatría!R34,false
+168,89,16,geriatrico,individualizar,75–79 años,900,959,todos,,Individualizar,,Biomarcadores de Alzheimer como screening,Evidencia insuficiente para screening universal,Hoja 16 - Geriatría!R35,false
+169,22,16,geriatrico,recomendado,75–79 años,900,959,todos,,Periódica,,Reposo o restricción de actividad física,USPSTF 2024,Hoja 16 - Geriatría!R36,false
+170,87,16,geriatrico,recomendado,75–79 años,900,959,todos,,Una vez,,Revacunación anual,CDC 2026,Hoja 16 - Geriatría!R37,true
+171,88,16,geriatrico,recomendado,80–84 años,960,1019,todos,,Periódica,,“Check-up” basado únicamente en laboratorio,Prioridad geriátrica,Hoja 16 - Geriatría!R38,false
+172,92,16,geriatrico,individualizar,80–84 años,960,1019,todos,,Individualizar,,Screening indiscriminado,"Beneficio depende de vida esperada, salud y screening previo",Hoja 16 - Geriatría!R39,false
+173,37,16,geriatrico,recomendado,80–84 años,960,1019,todos,,Individualizar según expectativa y riesgo (76–85 años),,Iniciar colonoscopia de rutina sin considerar salud global,USPSTF C,Hoja 16 - Geriatría!R40,false
+174,84,16,geriatrico,recomendado,80–84 años,960,1019,mujer,,≥75,,Mamografía automática,USPSTF I,Hoja 16 - Geriatría!R41,false
+175,24,16,geriatrico,individualizar,80–84 años,960,1019,todos,,Según riesgo/DXA,,Repetición anual,,Hoja 16 - Geriatría!R42,false
+176,89,16,geriatrico,individualizar,80–84 años,960,1019,todos,,Individualizar,,PET/CT o biomarcadores de rutina,,Hoja 16 - Geriatría!R43,false
+177,93,16,geriatrico,recomendado,≥85 años,1020,,todos,,Periódico,,Screening agresivo sin beneficio esperado,Principios de geriatría,Hoja 16 - Geriatría!R44,false
+178,92,16,geriatrico,recomendado,≥85 años,1020,,todos,,Según expectativa de vida y preferencias,,Continuar automáticamente todos los programas,Beneficio poblacional generalmente menor,Hoja 16 - Geriatría!R45,false
+179,87,16,geriatrico,recomendado,≥85 años,1020,,todos,,Según calendario,,Suspender vacunas por edad únicamente,CDC,Hoja 16 - Geriatría!R46,false
+180,22,16,geriatrico,recomendado,≥85 años,1020,,todos,,Continua,,Restricción de actividad,Evidencia favorable para ejercicio en personas de riesgo,Hoja 16 - Geriatría!R47,false
+181,94,16,geriatrico,recomendado,≥85 años,1020,,todos,,Periódica,,Mantener medicamentos preventivos sin reevaluar beneficio/riesgo,Fundamental,Hoja 16 - Geriatría!R48,false
+182,1,17,pediatrico,recomendado,Nacimiento–28 días,0,1,todos,,"Una vez, habitualmente en primeros días de vida",,"Creatinina, eGFR, proteinuria o ultrasonido renal en recién nacido sano sin indicación",Sí; el contenido depende del programa nacional,Hoja 17 - Nefrología!R3,true
+183,4,17,tamizaje_general,recomendado,0–2 años,0,35,todos,,Controles pediátricos,,"Creatinina, UACR, EGO o ultrasonido renal rutinarios",La valoración renal se integra al control pediátrico,Hoja 17 - Nefrología!R4,false
+184,27,17,tamizaje_general,recomendado,3–5 años,36,71,todos,,Al menos anual desde ≥3 años,12,Creatinina/UACR en niño sano de riesgo promedio,AAP recomienda PA anual desde los 3 años,Hoja 17 - Nefrología!R5,false
+185,27,17,tamizaje_general,recomendado,6–9 años,72,119,todos,,Anual / controles,12,"eGFR, proteinuria o ultrasonido renal universal","Prevención de hipertensión, uno de los principales factores de riesgo renal posteriores",Hoja 17 - Nefrología!R6,false
+186,27,17,tamizaje_general,individualizar,10–12 años,120,155,todos,,Periódica,,Panel renal completo en niño sano,Identificación de factores que posteriormente aumentan riesgo renal,Hoja 17 - Nefrología!R7,false
+187,27,17,tamizaje_general,recomendado,13–17 años,156,215,todos,,Al menos anual,12,Creatinina/UACR anual sin factores de riesgo,Importante para prevenir HTA y obesidad,Hoja 17 - Nefrología!R8,false
+188,27,17,tamizaje_general,individualizar,18–29 años,216,359,todos,,Cada 3–5 años si normal y riesgo bajo; más frecuente según contexto,48,"Creatinina, UACR, EGO y ultrasonido renal universales",USPSTF: todos los adultos deben ser evaluados para HTA,Hoja 17 - Nefrología!R9,false
+189,27,17,tamizaje_general,recomendado,30–39 años,360,479,todos,,Periódica,,“Perfil renal” anual obligatorio,"La prevención renal se centra en identificar HTA, diabetes y otros riesgos",Hoja 17 - Nefrología!R10,false
+190,27,17,tamizaje_general,recomendado,40–49 años,480,599,todos,,Periódica,,UACR/creatinina obligatorios cada año en todo adulto sano,Diabetes e HTA son causas principales de ERC,Hoja 17 - Nefrología!R11,false
+191,27,17,tamizaje_general,recomendado,50–59 años,600,719,todos,,Según programas preventivos,,"Ultrasonido renal, proteinuria de 24 h, cistatina C rutinaria",Reducir HTA/diabetes disminuye riesgo renal,Hoja 17 - Nefrología!R12,false
+192,27,17,tamizaje_general,individualizar,60–69 años,720,839,todos,,Según contexto,,No diagnosticar ERC únicamente por una eGFR aislada ligeramente reducida,"Aumenta la prevalencia de ERC, pero la edad aislada no convierte automáticamente al paciente en candidato a todos los estudios",Hoja 17 - Nefrología!R13,false
+193,27,17,tamizaje_general,individualizar,70–79 años,840,959,todos,,Individualizar,,"UACR, ecografía y estudios metabólicos indiscriminados",Especial importancia a función renal para ajuste de medicamentos,Hoja 17 - Nefrología!R14,false
+194,46,17,tamizaje_general,individualizar,≥80 años,960,,todos,,Individualizada,,“Check-up renal” agresivo sin impacto clínico esperado,"Priorizar función, seguridad farmacológica y comorbilidad",Hoja 17 - Nefrología!R15,false
+195,1,18,pediatrico,recomendado,Recién nacido,0,1,todos,,Una vez,,"No radiografía, TAC ni pruebas de función pulmonar en RN sano",Sí,Hoja 18 - Neumología!R3,true
+196,4,18,tamizaje_general,recomendado,0–2 años,0,35,todos,,En controles pediátricos,,No espirometría rutinaria,Sí,Hoja 18 - Neumología!R4,false
+197,87,18,tamizaje_general,recomendado,0–2 años,0,35,todos,,Según calendario,,No serologías para comprobar inmunidad de rutina,Sí,Hoja 18 - Neumología!R5,false
+198,95,18,tamizaje_general,recomendado,3–5 años,36,71,todos,,En controles,,No radiografía de tórax preventiva,Sí,Hoja 18 - Neumología!R6,false
+199,96,18,tamizaje_general,recomendado,3–5 años,36,71,todos,,Periódico,,No “prueba pulmonar” para detectar daño por humo en niño asintomático,Sí,Hoja 18 - Neumología!R7,false
+200,97,18,tamizaje_general,recomendado,6–9 años,72,119,todos,,Controles pediátricos,,No espirometría universal,Sí,Hoja 18 - Neumología!R8,false
+201,98,18,tamizaje_general,individualizar,6–9 años,72,119,todos,,Según clínica,,"No FeNO, eosinófilos o espirometría como screening de todos los niños",GINA: diagnóstico debe apoyarse en evidencia de variabilidad del flujo aéreo,Hoja 18 - Neumología!R9,false
+202,29,18,tamizaje_general,recomendado,10–17 años,120,215,todos,,Periódico,,No radiografía/TC para detectar daño por vapeo en asintomáticos,Muy importante,Hoja 18 - Neumología!R10,false
+203,98,18,tamizaje_general,individualizar,10–17 años,120,215,todos,,Según clínica,,No diagnosticar asma solo por síntomas,GINA 2026,Hoja 18 - Neumología!R11,false
+204,87,18,tamizaje_general,recomendado,10–17 años,120,215,todos,,Según calendario,,,Sí,Hoja 18 - Neumología!R12,false
+205,29,18,tamizaje_general,recomendado,18–29 años,216,359,todos,,En cada consulta preventiva,,No espirometría rutinaria,Prioridad máxima,Hoja 18 - Neumología!R13,false
+206,27,18,tamizaje_general,recomendado,18–29 años,216,359,todos,,Según prevención general,,,Sí,Hoja 18 - Neumología!R14,false
+207,98,18,tamizaje_general,individualizar,18–29 años,216,359,todos,,Según clínica,,No espirometría/FeNO universal,GINA,Hoja 18 - Neumología!R15,false
+208,29,18,tamizaje_general,recomendado,30–39 años,360,479,todos,,Periódico,,No TAC pulmonar preventiva,Sí,Hoja 18 - Neumología!R16,false
+209,99,18,tamizaje_general,recomendado,30–39 años,360,479,todos,,Historia ocupacional,,No TC en trabajador de bajo riesgo sin indicación,Sí,Hoja 18 - Neumología!R17,false
+210,100,18,tamizaje_general,individualizar,30–39 años,360,479,todos,,Individualizar,,No screening de EPOC en asintomáticos de bajo riesgo,GOLD 2026,Hoja 18 - Neumología!R18,false
+211,29,18,tamizaje_general,recomendado,40–49 años,480,599,todos,,Periódico,,No LDCT por edad aislada,A para intervención antitabaco en adultos que fuman,Hoja 18 - Neumología!R19,false
+212,101,18,tamizaje_general,individualizar,40–49 años,480,599,todos,,Según clínica,,No espirometría universal,GOLD 2026 / USPSTF,Hoja 18 - Neumología!R20,false
+213,98,18,tamizaje_general,individualizar,40–49 años,480,599,todos,,Según clínica,,No FeNO rutinario,GINA 2026,Hoja 18 - Neumología!R21,false
+214,102,18,tamizaje_general,recomendado,40–49 años,480,599,todos,,Historia,,No TC preventiva universal,Sí,Hoja 18 - Neumología!R22,false
+215,103,18,tamizaje_general,individualizar,50–59 años,600,719,todos,,Anual mientras sea elegible,12,No LDCT en no fumadores de riesgo promedio,USPSTF B,Hoja 18 - Neumología!R23,false
+216,101,18,tamizaje_general,no_recomendado,50–59 años,600,719,todos,,,,No espirometría de rutina,USPSTF D / GOLD,Hoja 18 - Neumología!R24,false
+217,87,18,tamizaje_general,recomendado,50–59 años,600,719,todos,,Según esquema,,,Sí,Hoja 18 - Neumología!R25,false
+218,103,18,tamizaje_general,individualizar,60–64 años,720,779,todos,,Anual si elegible,12,No radiografía de tórax como sustituto,USPSTF B,Hoja 18 - Neumología!R26,false
+219,101,18,tamizaje_general,recomendado,60–64 años,720,779,todos,,Periódico,,No espirometría universal,GOLD 2026,Hoja 18 - Neumología!R27,false
+220,87,18,tamizaje_general,recomendado,60–64 años,720,779,todos,,Según calendario,,,Sí,Hoja 18 - Neumología!R28,false
+221,103,18,tamizaje_general,recomendado,65–69 años,780,839,todos,,Anual,12,No LDCT en paciente de riesgo promedio,USPSTF B,Hoja 18 - Neumología!R29,false
+222,101,18,tamizaje_general,individualizar,65–69 años,780,839,todos,,Según síntomas,,No espirometría en asintomáticos de bajo riesgo,GOLD 2026,Hoja 18 - Neumología!R30,false
+223,87,18,tamizaje_general,recomendado,65–69 años,780,839,todos,,Según esquema,,,Sí,Hoja 18 - Neumología!R31,false
+224,103,18,tamizaje_general,recomendado,70–74 años,840,899,todos,,Anual,12,No continuar automáticamente si salud limita beneficio,USPSTF B,Hoja 18 - Neumología!R32,false
+225,101,18,tamizaje_general,individualizar,70–74 años,840,899,todos,,Individualizar,,No screening poblacional,GOLD,Hoja 18 - Neumología!R33,false
+226,104,18,tamizaje_general,recomendado,70–74 años,840,899,todos,,Según calendario,,,Sí,Hoja 18 - Neumología!R34,false
+227,103,18,tamizaje_general,recomendado,75–80 años,900,971,todos,,Anual hasta 80,12,No continuar si >15 años desde abandono del tabaco o esperanza de vida/condición no permite tratamiento,USPSTF B,Hoja 18 - Neumología!R35,false
+228,105,18,tamizaje_general,individualizar,75–80 años,900,971,todos,,Individualizar,,No PFT anual universal,Geriatría/neumología,Hoja 18 - Neumología!R36,false
+229,103,18,tamizaje_general,no_recomendado,>80 años,972,,todos,,,,No LDCT rutinaria,USPSTF,Hoja 18 - Neumología!R37,false
+230,106,18,tamizaje_general,individualizar,>80 años,972,,todos,,Individualizar,,No “check-up pulmonar” mediante TAC,Sí,Hoja 18 - Neumología!R38,false
+231,107,19,tamizaje_general,recomendado,Recién nacido,0,1,todos,,En atención neonatal,,,Sí,Hoja 19 - Neurologia!R3,false
+232,1,19,pediatrico,recomendado,Recién nacido,0,1,todos,,Una vez,,,Sí; puede detectar enfermedades con repercusión neurológica,Hoja 19 - Neurologia!R4,true
+233,2,19,pediatrico,recomendado,Recién nacido,0,1,todos,,Una vez,,,Sí; la hipoacusia infantil tiene impacto en desarrollo neurológico,Hoja 19 - Neurologia!R5,true
+234,108,19,tamizaje_general,recomendado,0–2 años,0,35,todos,,En controles pediátricos,,,Muy importante,Hoja 19 - Neurologia!R6,false
+235,109,19,tamizaje_general,recomendado,0–2 años,0,35,todos,,En controles,,,Sí,Hoja 19 - Neurologia!R7,false
+236,110,19,tamizaje_general,recomendado,0–2 años,0,35,todos,,Según programa pediátrico,,,Sí,Hoja 19 - Neurologia!R8,false
+237,111,19,tamizaje_general,recomendado,0–2 años,0,35,todos,,Según controles pediátricos,,,Sí,Hoja 19 - Neurologia!R9,false
+238,112,19,tamizaje_general,recomendado,3–5 años,36,71,todos,,En controles,,,Sí,Hoja 19 - Neurologia!R10,false
+239,113,19,tamizaje_general,recomendado,3–5 años,36,71,todos,,Si hay señales,,,No requiere RM/EEG rutinarios,Hoja 19 - Neurologia!R11,false
+240,114,19,tamizaje_general,recomendado,6–12 años,72,155,todos,,Durante controles,,,Sí,Hoja 19 - Neurologia!R12,false
+241,115,19,tamizaje_general,recomendado,6–12 años,72,155,todos,,Según consulta,,,Si hay síntomas -> evaluación dirigida,Hoja 19 - Neurologia!R13,false
+242,116,19,tamizaje_general,individualizar,6–12 años,72,155,todos,,Según clínica,,,EEG solo si existe sospecha,Hoja 19 - Neurologia!R14,false
+243,117,19,tamizaje_general,recomendado,13–17 años,156,215,todos,,Periódico,,,Sí,Hoja 19 - Neurologia!R15,false
+244,29,19,tamizaje_general,recomendado,13–17 años,156,215,todos,,Periódico,,,Sí,Hoja 19 - Neurologia!R16,false
+245,118,19,tamizaje_general,recomendado,13–17 años,156,215,todos,,Según actividad,,,Evaluación si existe lesión,Hoja 19 - Neurologia!R17,false
+246,109,19,tamizaje_general,recomendado,18–29 años,216,359,todos,,No necesita periodicidad fija si está sano,,,Sí cuando forma parte de consulta médica,Hoja 19 - Neurologia!R18,false
+247,27,19,tamizaje_general,individualizar,18–29 años,216,359,todos,,Según riesgo/edad,,,Fundamental para prevención de ictus,Hoja 19 - Neurologia!R19,false
+248,29,19,tamizaje_general,recomendado,18–29 años,216,359,todos,,Periódico,,,Alta prioridad,Hoja 19 - Neurologia!R20,false
+249,119,19,tamizaje_general,recomendado,18–29 años,216,359,todos,,Periódico,,,Importante para salud cerebral,Hoja 19 - Neurologia!R21,false
+250,120,19,tamizaje_general,recomendado,18–29 años,216,359,todos,,Periódico,,,Evaluación dirigida,Hoja 19 - Neurologia!R22,false
+251,14,19,tamizaje_general,recomendado,18–29 años,216,359,todos,,Según atención preventiva,,,USPSTF: B,Hoja 19 - Neurologia!R23,false
+252,27,19,tamizaje_general,individualizar,30–39 años,360,479,todos,,Según riesgo,,,Prevención vascular cerebral,Hoja 19 - Neurologia!R24,false
+253,28,19,tamizaje_general,recomendado,30–39 años,360,479,todos,,Según edad/riesgo,,,Prevención de enfermedad cerebrovascular,Hoja 19 - Neurologia!R25,false
+254,115,19,tamizaje_general,individualizar,30–39 años,360,479,todos,,Si síntomas,,,No neuroimagen preventiva,Hoja 19 - Neurologia!R26,false
+255,120,19,tamizaje_general,individualizar,30–39 años,360,479,todos,,Según síntomas,,,No polisomnografía universal,Hoja 19 - Neurologia!R27,false
+256,27,19,tamizaje_general,recomendado,40–49 años,480,599,todos,,Habitualmente anual si ≥40 o riesgo,12,,Prevención de ictus,Hoja 19 - Neurologia!R28,false
+257,13,19,tamizaje_general,individualizar,40–49 años,480,599,todos,,Según riesgo,,,Importante para prevención cerebrovascular,Hoja 19 - Neurologia!R29,false
+258,14,19,tamizaje_general,recomendado,40–49 años,480,599,todos,,Periódico,,,Depresión: USPSTF B,Hoja 19 - Neurologia!R30,false
+259,120,19,tamizaje_general,individualizar,40–49 años,480,599,todos,,Según síntomas/riesgo,,,No screening instrumental universal,Hoja 19 - Neurologia!R31,false
+260,121,19,tamizaje_general,recomendado,50–59 años,600,719,todos,,Periódico,,,Mayor prioridad preventiva,Hoja 19 - Neurologia!R32,false
+261,89,19,tamizaje_general,recomendado,50–59 años,600,719,todos,,En consulta,,,No hay evidencia suficiente para screening cognitivo universal,Hoja 19 - Neurologia!R33,false
+262,90,19,tamizaje_general,individualizar,50–59 años,600,719,todos,,Individualizar,,,USPSTF: evidencia insuficiente en asintomáticos ≥50,Hoja 19 - Neurologia!R34,false
+263,115,19,tamizaje_general,individualizar,50–59 años,600,719,todos,,Según síntomas,,,Neuroimagen solo si indicada,Hoja 19 - Neurologia!R35,false
+264,122,19,tamizaje_general,recomendado,60–64 años,720,779,todos,,Periódico,,,Prevención primaria de ictus,Hoja 19 - Neurologia!R36,false
+265,89,19,tamizaje_general,recomendado,60–64 años,720,779,todos,,Periódico,,,Screening formal: evidencia insuficiente,Hoja 19 - Neurologia!R37,false
+266,120,19,tamizaje_general,individualizar,60–64 años,720,779,todos,,Según clínica,,,No polisomnografía universal,Hoja 19 - Neurologia!R38,false
+267,89,19,tamizaje_general,recomendado,65–69 años,780,839,todos,,Periódico,,,USPSTF: evidencia insuficiente para screening universal,Hoja 19 - Neurologia!R39,false
+268,22,19,tamizaje_general,recomendado,65–69 años,780,839,todos,,Periódico,,,Especialmente importante desde 65 años,Hoja 19 - Neurologia!R40,false
+269,90,19,tamizaje_general,individualizar,65–69 años,780,839,todos,,Individualizar,,,Evidencia insuficiente para screening universal,Hoja 19 - Neurologia!R41,false
+270,6,19,tamizaje_general,individualizar,65–69 años,780,839,todos,,Individualizar,,,Impacta riesgo de caídas,Hoja 19 - Neurologia!R42,false
+271,122,19,tamizaje_general,recomendado,65–69 años,780,839,todos,,Periódico,,,Prevención de ictus/demencia vascular,Hoja 19 - Neurologia!R43,false
+272,89,19,tamizaje_general,individualizar,70–79 años,840,959,todos,,Individualizar,,,No existe evidencia suficiente para recomendar screening universal,Hoja 19 - Neurologia!R44,false
+273,22,19,tamizaje_general,recomendado,70–79 años,840,959,todos,,Periódico,,,Muy importante | Ejercicio recomendado si hay riesgo aumentado,Hoja 19 - Neurologia!R45,false
+275,90,19,tamizaje_general,individualizar,70–79 años,840,959,todos,,Individualizar,,,Puede contribuir a aislamiento y deterioro funcional,Hoja 19 - Neurologia!R47,false
+276,123,19,tamizaje_general,recomendado,70–79 años,840,959,todos,,Periódico,,,Alta utilidad preventiva,Hoja 19 - Neurologia!R48,false
+277,89,19,tamizaje_general,individualizar,≥80 años,960,,todos,,Individualizar,,,Más importante la función que una batería indiscriminada,Hoja 19 - Neurologia!R49,false
+278,22,19,tamizaje_general,recomendado,≥80 años,960,,todos,,Periódico,,,Prevención individualizada,Hoja 19 - Neurologia!R50,false
+279,124,19,tamizaje_general,recomendado,≥80 años,960,,todos,,Periódico,,,Fundamental,Hoja 19 - Neurologia!R51,false
+280,120,19,tamizaje_general,individualizar,≥80 años,960,,todos,,Según clínica,,,Diagnóstico dirigido,Hoja 19 - Neurologia!R52,false
+281,125,19,tamizaje_general,individualizar,≥80 años,960,,todos,,Individualizar,,,Balance beneficio/vida funcional,Hoja 19 - Neurologia!R53,false
+282,2,20,pediatrico,recomendado,Recién nacido,0,1,todos,,"Una vez, idealmente antes del alta",,,Fundamental para detectar hipoacusia congénita,Hoja 20 - Otorrinolaringología!R3,true
+284,126,20,tamizaje_general,recomendado,Recién nacido,0,1,todos,,Evaluación neonatal,,,Inspección clínica,Hoja 20 - Otorrinolaringología!R5,false
+285,127,20,tamizaje_general,individualizar,0–3 meses,0,3,todos,,Antes de 2–3 meses,,,JCIH recomienda diagnóstico audiológico temprano,Hoja 20 - Otorrinolaringología!R6,false
+286,128,20,tamizaje_general,recomendado,0–4 años,0,59,todos,,En controles pediátricos,,,AAP recomienda vigilancia continua del desarrollo auditivo,Hoja 20 - Otorrinolaringología!R7,false
+287,129,20,tamizaje_general,recomendado,0–4 años,0,59,todos,,Según controles,,,No requiere ORL rutinario si está sano,Hoja 20 - Otorrinolaringología!R8,false
+288,130,20,tamizaje_general,recomendado,0–4 años,0,59,todos,,Continuo,,,Alteración puede ser primera señal de hipoacusia,Hoja 20 - Otorrinolaringología!R9,false
+289,131,20,tamizaje_general,recomendado,4–5 años,48,71,todos,,Según calendario pediátrico,,,AAP recomienda screening tecnológico desde los 4 años,Hoja 20 - Otorrinolaringología!R10,false
+290,90,20,tamizaje_general,recomendado,6–10 años,72,131,todos,,Según calendario pediátrico,,,Puede realizarse en atención primaria/escuela,Hoja 20 - Otorrinolaringología!R11,false
+291,129,20,tamizaje_general,individualizar,6–10 años,72,131,todos,,Individualizar,,,"Busca cerumen, otitis, alteraciones del tímpano",Hoja 20 - Otorrinolaringología!R12,false
+292,90,20,tamizaje_general,recomendado,11–17 años,132,215,todos,,Periódico,,,Continúa vigilancia auditiva,Hoja 20 - Otorrinolaringología!R13,false
+293,132,20,tamizaje_general,recomendado,11–17 años,132,215,todos,,Periódico,,,"Música, audífonos, conciertos, maquinaria, videojuegos",Hoja 20 - Otorrinolaringología!R14,false
+294,87,20,tamizaje_general,recomendado,11–17 años,132,215,todos,,11–12 años; catch-up hasta 26,,,"Prevención de cánceres asociados a HPV, incluidos orofaríngeos",Hoja 20 - Otorrinolaringología!R15,false
+295,133,20,tamizaje_general,recomendado,11–17 años,132,215,todos,,En controles,,,Polisomnografía solo si sospecha,Hoja 20 - Otorrinolaringología!R16,false
+296,90,20,tamizaje_general,no_recomendado,18–29 años,216,359,todos,,Individualizar,,No hay recomendación universal de audiometría,Preguntar por síntomas/exposición,Hoja 20 - Otorrinolaringología!R17,false
+297,29,20,tamizaje_general,recomendado,18–29 años,216,359,todos,,Periódico,,,Prevención de cáncer de cabeza y cuello,Hoja 20 - Otorrinolaringología!R18,false
+298,134,20,tamizaje_general,recomendado,18–29 años,216,359,todos,,Periódico,,,Factor importante para cáncer de cabeza/cuello,Hoja 20 - Otorrinolaringología!R19,false
+299,87,20,tamizaje_general,recomendado,18–29 años,216,359,todos,,Hasta 26 años,,,Prevención primaria,Hoja 20 - Otorrinolaringología!R20,false
+300,90,20,tamizaje_general,individualizar,30–39 años,360,479,todos,,Individualizar,,,No audiometría universal basada en evidencia,Hoja 20 - Otorrinolaringología!R21,false
+301,29,20,tamizaje_general,recomendado,30–39 años,360,479,todos,,Periódico,,,Prevención de cáncer ORL,Hoja 20 - Otorrinolaringología!R22,false
+302,135,20,tamizaje_general,recomendado,30–39 años,360,479,todos,,En consulta,,,Laringoscopia solo si síntomas persistentes,Hoja 20 - Otorrinolaringología!R23,false
+303,136,20,tamizaje_general,individualizar,30–39 años,360,479,todos,,Individualizar,,,No US tiroideo rutinario,Hoja 20 - Otorrinolaringología!R24,false
+304,90,20,tamizaje_general,individualizar,40–49 años,480,599,todos,,Según síntomas/riesgo,,,USPSTF no establece beneficio del screening universal,Hoja 20 - Otorrinolaringología!R25,false
+305,132,20,tamizaje_general,recomendado,40–49 años,480,599,todos,,Periódico,,,Prevención de hipoacusia,Hoja 20 - Otorrinolaringología!R26,false
+306,137,20,tamizaje_general,recomendado,40–49 años,480,599,todos,,Periódico,,,Importante para cáncer de cabeza y cuello,Hoja 20 - Otorrinolaringología!R27,false
+307,138,20,tamizaje_general,individualizar,40–49 años,480,599,todos,,Individualizar,,,No existe evidencia suficiente para screening poblacional de cáncer oral,Hoja 20 - Otorrinolaringología!R28,false
+308,90,20,tamizaje_general,individualizar,50–59 años,600,719,todos,,Según síntomas/preocupación,,,USPSTF: evidencia insuficiente para screening asintomático ≥50,Hoja 20 - Otorrinolaringología!R29,false
+309,139,20,tamizaje_general,individualizar,50–59 años,600,719,todos,,Según necesidad,,,AAO-HNS enfatiza evaluación audiométrica ante sospecha,Hoja 20 - Otorrinolaringología!R30,false
+310,140,20,tamizaje_general,recomendado,50–59 años,600,719,todos,,En controles,,,Laringoscopia si >4 semanas o sospecha grave,Hoja 20 - Otorrinolaringología!R31,false
+311,141,20,tamizaje_general,no_recomendado,50–59 años,600,719,todos,,,,No ultrasonido rutinario,USPSTF recomienda no screening de cáncer tiroideo asintomático,Hoja 20 - Otorrinolaringología!R32,false
+312,90,20,tamizaje_general,individualizar,60–64 años,720,779,todos,,Según clínica,,,No existe recomendación universal de screening,Hoja 20 - Otorrinolaringología!R33,false
+313,139,20,tamizaje_general,individualizar,60–64 años,720,779,todos,,Según necesidad,,,Prueba diagnóstica,Hoja 20 - Otorrinolaringología!R34,false
+314,22,20,tamizaje_general,recomendado,60–64 años,720,779,todos,,Periódico,,,Especialmente si aparece vértigo o inestabilidad,Hoja 20 - Otorrinolaringología!R35,false
+315,29,20,tamizaje_general,recomendado,60–64 años,720,779,todos,,Periódico,,,Prevención de cáncer ORL,Hoja 20 - Otorrinolaringología!R36,false
+316,90,20,tamizaje_general,individualizar,65–69 años,780,839,todos,,Periódico según clínica,,,USPSTF: evidencia insuficiente para screening universal,Hoja 20 - Otorrinolaringología!R37,false
+317,139,20,tamizaje_general,individualizar,65–69 años,780,839,todos,,Según necesidad,,,AAO-HNS 2026 enfatiza evaluación audiométrica tras sospecha,Hoja 20 - Otorrinolaringología!R38,false
+318,22,20,tamizaje_general,individualizar,65–69 años,780,839,todos,,Individualizar,,,No videonistagmografía rutinaria,Hoja 20 - Otorrinolaringología!R39,false
+319,142,20,tamizaje_general,recomendado,65–69 años,780,839,todos,,En controles,,,Estudio instrumental solo si síntomas,Hoja 20 - Otorrinolaringología!R40,false
+320,90,20,tamizaje_general,individualizar,70–79 años,840,959,todos,,Periódico,,,"Alta prevalencia, pero beneficio del screening universal sigue incierto",Hoja 20 - Otorrinolaringología!R41,false
+321,139,20,tamizaje_general,individualizar,70–79 años,840,959,todos,,Según clínica,,,No necesariamente anual,Hoja 20 - Otorrinolaringología!R42,false
+322,22,20,tamizaje_general,recomendado,70–79 años,840,959,todos,,Periódico,,,Evaluación dirigida,Hoja 20 - Otorrinolaringología!R43,false
+323,143,20,tamizaje_general,recomendado,70–79 años,840,959,todos,,Periódico,,,Videofluoroscopia/FEES solo si indicación,Hoja 20 - Otorrinolaringología!R44,false
+324,90,20,tamizaje_general,individualizar,≥80 años,960,,todos,,Según función/síntomas,,,Priorizar comunicación y función,Hoja 20 - Otorrinolaringología!R45,false
+325,139,20,tamizaje_general,individualizar,≥80 años,960,,todos,,Individualizar,,,Diagnóstica,Hoja 20 - Otorrinolaringología!R46,false
+326,22,20,tamizaje_general,individualizar,≥80 años,960,,todos,,Individualizar,,,No pruebas vestibulares universales,Hoja 20 - Otorrinolaringología!R47,false
+327,144,20,tamizaje_general,recomendado,≥80 años,960,,todos,,Periódico,,,Estudios si aparecen síntomas,Hoja 20 - Otorrinolaringología!R48,false
+328,145,21,pediatrico,recomendado,Recién nacido,0,1,todos,,Una vez,,,Detecta enfermedad falciforme y otras hemoglobinopatías; fundamental para intervención temprana. (CDC),Hoja 21 - Hematologia!R3,true
+329,1,21,pediatrico,recomendado,Recién nacido,0,1,todos,,Una vez,,,Incluye enfermedades con repercusión hematológica/metabólica según programa nacional,Hoja 21 - Hematologia!R4,true
+330,15,21,tamizaje_general,no_recomendado,Recién nacido,0,1,todos,,Solo indicación,,No se necesita CBC rutinario en RN sano,No se necesita CBC rutinario en RN sano,Hoja 21 - Hematologia!R5,false
+331,146,21,tamizaje_general,individualizar,Recién nacido,0,1,todos,,Al nacimiento si indicado,,,No es un “screening hematológico” universal de enfermedad,Hoja 21 - Hematologia!R6,false
+332,15,21,tamizaje_general,no_recomendado,0–5 meses,0,5,todos,,No rutinario,,Solo si síntomas/indicación,Solo si síntomas/indicación,Hoja 21 - Hematologia!R7,false
+333,147,21,tamizaje_general,no_recomendado,0–5 meses,0,5,todos,,No rutinario,,No se recomienda medir reservas de hierro universalmente,No se recomienda medir reservas de hierro universalmente,Hoja 21 - Hematologia!R8,false
+334,15,21,tamizaje_general,individualizar,6–11 meses,6,11,todos,,Alrededor de 9–12 meses en programas que lo indican,,,USPSTF: evidencia insuficiente para determinar beneficio/daño del screening universal 6–24 meses; AAP/CDC han recomendado estrategias de screening en determinados momentos. (USPSTF),Hoja 21 - Hematologia!R9,false
+335,15,21,tamizaje_general,individualizar,12–24 meses,12,24,todos,,Especialmente si riesgo nutricional,,,USPSTF mantiene I: evidencia insuficiente para screening universal de anemia ferropénica. (USPSTF),Hoja 21 - Hematologia!R10,false
+336,147,21,tamizaje_general,no_recomendado,12–24 meses,12,24,todos,,Solo si sospecha/anemia,,"Ferritina es útil para confirmar deficiencia, pero no es prueba universal en niños sanos","Ferritina es útil para confirmar deficiencia, pero no es prueba universal en niños sanos",Hoja 21 - Hematologia!R11,false
+337,15,21,tamizaje_general,individualizar,2–5 años,24,71,todos,,No necesariamente anual,12,,CDC históricamente recomienda screening periódico principalmente en niños con riesgo aumentado. (USPSTF),Hoja 21 - Hematologia!R12,false
+338,148,21,tamizaje_general,individualizar,2–5 años,24,71,todos,,Según exposición,,,CDC 2026: prueba sanguínea es la mejor forma de detectar exposición; todos los niños con riesgo deben ser evaluados. (CDC),Hoja 21 - Hematologia!R13,false
+339,15,21,tamizaje_general,no_recomendado,6–12 años,72,155,todos,,No rutinario,,No hay evidencia para CBC periódico en niños asintomáticos,No hay evidencia para CBC periódico en niños asintomáticos,Hoja 21 - Hematologia!R14,false
+340,147,21,tamizaje_general,no_recomendado,6–12 años,72,155,todos,,Solo indicación,,"Buscar si anemia, dieta de riesgo, sangrado, etc.","Buscar si anemia, dieta de riesgo, sangrado, etc.",Hoja 21 - Hematologia!R15,false
+341,148,21,tamizaje_general,individualizar,6–12 años,72,155,todos,,Individualizar,,,No es necesario en niño sin exposición,Hoja 21 - Hematologia!R16,false
+342,15,21,tamizaje_general,no_recomendado,13–17 años,156,215,todos,,No rutinario,,Especialmente importante no convertirlo en “chequeo anual”,Especialmente importante no convertirlo en “chequeo anual”,Hoja 21 - Hematologia!R17,false
+343,147,21,tamizaje_general,individualizar,13–17 años,156,215,todos,,Individualizar,,,"Considerar ante menstruación abundante, síntomas o anemia; no es universal",Hoja 21 - Hematologia!R18,false
+344,149,21,tamizaje_general,no_recomendado,13–17 años,156,215,todos,,No,,No se recomienda en adolescentes asintomáticos,No se recomienda en adolescentes asintomáticos,Hoja 21 - Hematologia!R19,false
+345,150,21,tamizaje_general,no_recomendado,13–17 años,156,215,todos,,No,,No sirve como screening general,No sirve como screening general,Hoja 21 - Hematologia!R20,false
+346,15,21,tamizaje_general,no_recomendado,18–29 años,216,359,todos,,No,,No existe recomendación para CBC anual en adulto sano,No existe recomendación para CBC anual en adulto sano,Hoja 21 - Hematologia!R21,false
+347,147,21,tamizaje_general,no_recomendado,18–29 años,216,359,todos,,,,Puede ser útil si síntomas/menstruación abundante/dieta de riesgo,Puede ser útil si síntomas/menstruación abundante/dieta de riesgo,Hoja 21 - Hematologia!R22,false
+348,151,21,tamizaje_general,no_recomendado,18–29 años,216,359,todos,,,,Solo si indicación clínica/nutricional,Solo si indicación clínica/nutricional,Hoja 21 - Hematologia!R23,false
+349,149,21,tamizaje_general,no_recomendado,18–29 años,216,359,todos,,,,ASH desaconseja screening de población general,ASH desaconseja screening de población general,Hoja 21 - Hematologia!R24,false
+350,150,21,tamizaje_general,no_recomendado,18–29 años,216,359,todos,,,,No screening,No screening,Hoja 21 - Hematologia!R25,false
+351,152,21,tamizaje_general,no_recomendado,18–29 años,216,359,todos,,,,"Diagnóstico, no prevención","Diagnóstico, no prevención",Hoja 21 - Hematologia!R26,false
+352,15,21,tamizaje_general,no_recomendado,30–39 años,360,479,todos,,,,No hay beneficio demostrado de CBC periódico en asintomáticos,No hay beneficio demostrado de CBC periódico en asintomáticos,Hoja 21 - Hematologia!R27,false
+353,147,21,tamizaje_general,no_recomendado,30–39 años,360,479,todos,,,,Individualizar según situación clínica,Individualizar según situación clínica,Hoja 21 - Hematologia!R28,false
+354,149,21,tamizaje_general,no_recomendado,30–39 años,360,479,todos,,,,No realizar en personas sin VTE/indicación,No realizar en personas sin VTE/indicación,Hoja 21 - Hematologia!R29,false
+355,153,21,tamizaje_general,individualizar,30–39 años,360,479,todos,,Una vez si no se conoce estado,,,ACOG recomienda ofrecer estudio universal antes del embarazo o al inicio prenatal si no existe resultado previo. (ACOG),Hoja 21 - Hematologia!R30,true
+356,15,21,tamizaje_general,no_recomendado,40–49 años,480,599,todos,,,,No screening hematológico rutinario,No screening hematológico rutinario,Hoja 21 - Hematologia!R31,false
+357,147,21,tamizaje_general,no_recomendado,40–49 años,480,599,todos,,,,No en asintomáticos,No en asintomáticos,Hoja 21 - Hematologia!R32,false
+358,149,21,tamizaje_general,no_recomendado,40–49 años,480,599,todos,,,,No,No,Hoja 21 - Hematologia!R33,false
+359,154,21,tamizaje_general,no_recomendado,40–49 años,480,599,todos,,,,No screening de mieloma,No screening de mieloma,Hoja 21 - Hematologia!R34,false
+360,155,21,tamizaje_general,individualizar,40–49 años,480,599,todos,,Una vez si estado desconocido,,,Principalmente para consejo reproductivo,Hoja 21 - Hematologia!R35,true
+361,15,21,tamizaje_general,no_recomendado,50–59 años,600,719,todos,,,,No se recomienda como screening poblacional de cáncer hematológico,No se recomienda como screening poblacional de cáncer hematológico,Hoja 21 - Hematologia!R36,false
+362,147,21,tamizaje_general,no_recomendado,50–59 años,600,719,todos,,,,No,No,Hoja 21 - Hematologia!R37,false
+363,154,21,tamizaje_general,no_recomendado,50–59 años,600,719,todos,,,,No screening de mieloma múltiple en asintomáticos,No screening de mieloma múltiple en asintomáticos,Hoja 21 - Hematologia!R38,false
+364,149,21,tamizaje_general,no_recomendado,50–59 años,600,719,todos,,,,No,No,Hoja 21 - Hematologia!R39,false
+365,15,21,tamizaje_general,no_recomendado,60–64 años,720,779,todos,,,,No screening hematológico específico,No screening hematológico específico,Hoja 21 - Hematologia!R40,false
+366,147,21,tamizaje_general,no_recomendado,60–64 años,720,779,todos,,,,Individualizar,Individualizar,Hoja 21 - Hematologia!R41,false
+367,154,21,tamizaje_general,no_recomendado,60–64 años,720,779,todos,,,,No screening de gammapatía/mieloma,No screening de gammapatía/mieloma,Hoja 21 - Hematologia!R42,false
+368,15,21,tamizaje_general,no_recomendado,65–74 años,780,899,todos,,,,No existe recomendación de CBC anual simplemente por edad,No existe recomendación de CBC anual simplemente por edad,Hoja 21 - Hematologia!R43,false
+369,151,21,tamizaje_general,individualizar,65–74 años,780,899,todos,,"Si anemia/macrocitosis, neuropatía, dieta/medicación de riesgo",,,No screening hematológico universal,Hoja 21 - Hematologia!R44,false
+370,147,21,tamizaje_general,individualizar,65–74 años,780,899,todos,,Si sospecha,,,No universal,Hoja 21 - Hematologia!R45,false
+371,149,21,tamizaje_general,no_recomendado,65–74 años,780,899,todos,,,,No,No,Hoja 21 - Hematologia!R46,false
+372,15,21,tamizaje_general,no_recomendado,≥75 años,900,,todos,,Individualizar,,"Se solicita por síntomas, enfermedad, medicamentos o seguimiento","Se solicita por síntomas, enfermedad, medicamentos o seguimiento",Hoja 21 - Hematologia!R47,false
+373,151,21,tamizaje_general,individualizar,≥75 años,900,,todos,,Según clínica,,,"Mayor probabilidad de indicaciones clínicas, pero no screening universal",Hoja 21 - Hematologia!R48,false
+374,154,21,tamizaje_general,no_recomendado,≥75 años,900,,todos,,,,Solo sospecha clínica/laboratorial,Solo sospecha clínica/laboratorial,Hoja 21 - Hematologia!R49,false
+375,150,21,tamizaje_general,no_recomendado,≥75 años,900,,todos,,,,Solo indicación,Solo indicación,Hoja 21 - Hematologia!R50,false
+376,156,23,tamizaje_general,recomendado,18 años,216,,todos,,Al alcanzar la mayoría de edad y actualizar periódicamente.,,,,Hoja 23 - Medicina Paliativa!R3,false
+377,14,23,tamizaje_general,recomendado,18 años,216,,todos,,Durante la evaluación de salud preventiva del adulto.,,,,Hoja 23 - Medicina Paliativa!R4,false
+378,157,23,tamizaje_general,recomendado,Cualquier edad,,,todos,,Al asumir el rol de cuidador de un familiar o dependiente.,,,,Hoja 23 - Medicina Paliativa!R5,false
+379,158,23,tamizaje_general,recomendado,≥ 18 años,216,,todos,,En la valoración clínica integral preventiva.,,,,Hoja 23 - Medicina Paliativa!R6,false
+380,159,23,tamizaje_general,recomendado,≥ 65 años,780,,todos,,En la evaluación geriátrica inicial y seguimiento anual.,12,,,Hoja 23 - Medicina Paliativa!R7,false
+381,160,24,reproductivo,recomendado,< 25 años (mujeres sexualmente activas),180,299,mujer,,Anual,12,,,Hoja 24 - Medicina de la reprod!R3,false
+382,160,24,reproductivo,individualizar,>= 25 años (mujeres con nuevos factores de riesgo),300,,mujer,,Solo si existen nuevos factores de riesgo o nueva pareja,,,,Hoja 24 - Medicina de la reprod!R3,false
+383,39,24,reproductivo,recomendado,18 a 45 años,216,551,mujer,,En la consulta preconcepcional (idealmente 3 a 6 meses antes de buscar embarazo).,,,,Hoja 24 - Medicina de la reprod!R4,false
+384,161,24,reproductivo,recomendado,18 a 50 años,216,611,todos,,Una sola vez en la vida (previo a la concepción o en el primer trimestre).,,,,Hoja 24 - Medicina de la reprod!R5,true
+385,28,24,reproductivo,recomendado,18 a 45 años,216,551,mujer,,En la evaluación preconcepcional inicial o en el examen preventivo general.,,,,Hoja 24 - Medicina de la reprod!R6,false
+386,87,24,reproductivo,recomendado,VPH: 9 a 26 años (rutina),108,323,todos,,Esquema rutinario de vacunación VPH,,,,Hoja 24 - Medicina de la reprod!R7,false
+387,87,24,reproductivo,individualizar,VPH: 27 a 45 años (decisión compartida),324,551,todos,,Decisión compartida según riesgo,,,,Hoja 24 - Medicina de la reprod!R7,false
+388,87,24,reproductivo,individualizar,SRP y Varicela: 18 a 45 años,216,551,todos,,Si no hay evidencia de inmunidad,,,,Hoja 24 - Medicina de la reprod!R7,false
+389,162,24,reproductivo,recomendado,>= 30 años (asesoramiento educativo),360,,mujer,,Asesoramiento educativo sobre la ventana reproductiva,,,,Hoja 24 - Medicina de la reprod!R8,false
+390,162,24,reproductivo,recomendado,>= 35 años (evaluación formal tras 6 meses de búsqueda),420,,mujer,,Evaluación formal tras 6 meses de búsqueda de embarazo,,,,Hoja 24 - Medicina de la reprod!R8,false
+391,2,25,tamizaje_general,recomendado,Recién Nacidos (0 a 28 días),0,1,todos,,Al nacer (idealmente antes del alta hospitalaria o dentro del primer mes).,,,,Hoja 25 - Audiología!R3,true
+392,139,25,tamizaje_general,recomendado,Etapa Escolar (3 a 10 años),36,131,todos,,"Edades clave: A los 4, 5, 6, 8 y 10 años (o al ingreso escolar).",,,,Hoja 25 - Audiología!R4,false
+393,139,25,tamizaje_general,recomendado,Adolescencia (11 a 18 años),132,227,todos,,"Al menos una vez entre los 11 y 14 años, y entre los 15 y 18 años.",,,,Hoja 25 - Audiología!R5,false
+394,14,26,preoperatorio,recomendado,≥ 18 años,216,,todos,,Evaluación prequirúrgica en personas asintomáticas que van a someterse a cirugía electiva.,,,,Hoja 26 - Algología!R3,false
+395,163,26,tamizaje_general,recomendado,18 a 65 años,216,791,todos,,Durante la consulta de medicina preventiva si hay síntomas imprecisos de fatiga o malestar general.,,,,Hoja 26 - Algología!R4,false
+396,164,26,preoperatorio,recomendado,≥ 18 años,216,,todos,,Previo a la prescripción o manejo analgésico preventivo por un procedimiento.,,,,Hoja 26 - Algología!R5,false
+397,23,26,tamizaje_general,recomendado,Etapa Escolar (6 a 17 años),72,215,todos,,Peso de mochila y postura,,,,Hoja 26 - Algología!R6,false
+398,23,26,tamizaje_general,recomendado,Adultos (18 a 64 años),216,779,todos,,Evaluación en el entorno laboral,,,,Hoja 26 - Algología!R6,false
+399,75,26,tamizaje_general,recomendado,≥ 65 años,780,,todos,,En el chequeo gerontológico/preventivo anual.,12,,,Hoja 26 - Algología!R7,false
+400,165,27,tamizaje_general,recomendado,Infancia y Adolescencia (0 a 17 años),0,215,todos,,Anual durante las revisiones pediátricas / escolares habituales.,12,,,Hoja 27 - Cirugia de tórax!R3,false
+401,166,27,tamizaje_general,no_recomendado,Adultos de Mediana Edad (40 a 49 años),480,599,todos,,Solo en la valoración preoperatoria electiva de cirugías mayores no torácicas o evaluación de riesgo laboral.,,,,Hoja 27 - Cirugia de tórax!R5,false
+402,167,27,tamizaje_general,recomendado,Adultos Mayores (≥50 años),600,,todos,,Anual durante el chequeo médico preventivo integral.,12,,,Hoja 27 - Cirugia de tórax!R6,false
+403,1,28,pediatrico,recomendado,Infancia y Adolescencia (0 a 17 años),0,1,todos,,Única (entre el 3.er y 5.º día de vida).,,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R3,true
+404,6,28,tamizaje_general,recomendado,Infancia y Adolescencia (0 a 17 años),0,215,todos,,En cada consulta sana (3 a 5 años).,48,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R4,false
+405,27,28,tamizaje_general,recomendado,Infancia y Adolescencia (0 a 17 años),36,215,todos,,Anual a partir de los 3 años.,12,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R5,false
+406,27,28,tamizaje_general,recomendado,Adultos Jóvenes (18 a 34 años),216,419,todos,,Cada 3 a 5 años (si es < 120/80 mmHg).,48,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R6,false
+407,49,28,tamizaje_general,recomendado,Adultos Jóvenes (18 a 34 años),252,359,con_cervix,,Cada 3 años (en personas con cérvix de 21 a 29 años).,36,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R7,false
+408,14,28,tamizaje_general,recomendado,Adultos Jóvenes (18 a 34 años),216,419,todos,,Anual en el chequeo general.,12,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R8,false
+409,13,28,tamizaje_general,recomendado,Hombres >= 35 años,420,,hombre,,Cada 5 años (a partir de los 35 años en hombres y 45 en mujeres sin riesgo cardiovascular).,60,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R9,false
+410,13,28,tamizaje_general,recomendado,Mujeres >= 45 años,540,,mujer,,Cada 5 años (a partir de los 35 años en hombres y 45 en mujeres sin riesgo cardiovascular).,60,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R9,false
+411,28,28,tamizaje_general,recomendado,Adultos de Mediana Edad (35 a 49 años),420,599,todos,,Cada 3 años (a partir de los 35 años hasta los 70 años).,36,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R10,false
+412,84,28,tamizaje_general,recomendado,Adultos de Mediana Edad (35 a 49 años),480,899,mujer,,Bienal (cada 2 años) de los 40 a los 74 años.,24,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R11,false
+413,49,28,tamizaje_general,recomendado,Adultos de Mediana Edad (35 a 49 años),360,791,con_cervix,,Cada 5 años (solo o combinado con citología de los 30 a los 65 años).,60,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R12,false
+414,37,28,tamizaje_general,recomendado,Adultos Mayores de Mediana Edad (50 a 64 años),540,911,todos,,FIT: Anual. | Colonoscopia: Cada 10 años (de los 45 a los 75 años).,120,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R13,false
+415,43,28,tamizaje_general,individualizar,Adultos Mayores de Mediana Edad (50 a 64 años),660,839,hombre,,De los 55 a los 69 años (decisión compartida / individualizada).,,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R14,false
+416,24,28,tamizaje_general,recomendado,Adultos Mayores (>= 65 años),780,,mujer,,Al menos una vez a partir de los 65 años en mujeres (o antes si hay riesgo acumulado).,,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R15,true
+417,63,28,tamizaje_general,recomendado,Adultos Mayores (>= 65 años),780,911,hombre,,Única vez entre los 65 y 75 años (específicamente en hombres que hayan fumado alguna vez).,,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R16,true
+418,89,28,tamizaje_general,recomendado,Adultos Mayores (>= 65 años),780,,todos,,Anual a partir de los 65 años.,12,,USPSTF / AAFP,Hoja 28 - Medicina Familiar!R17,false
+419,168,29,tamizaje_general,recomendado,Infancia y Adolescencia (0 a 17 años),0,215,todos,,En las revisiones pediátricas escolares de rutina.,,,ACR / EULAR,Hoja 29 - Reumatologia!R3,false
+420,169,29,tamizaje_general,recomendado,Adultos Jóvenes (18 a 39 años),216,479,todos,,En el chequeo preventivo si surgen molestias axiales.,,,ACR / EULAR,Hoja 29 - Reumatologia!R4,false
+421,170,29,tamizaje_general,recomendado,Adultos de Mediana Edad (40 a 49 años),480,599,todos,,Cada 3 a 5 años (integrado al perfil metabólico general).,48,,ACR / EULAR,Hoja 29 - Reumatologia!R5,false
+422,24,29,tamizaje_general,individualizar,Mujeres 50-64 años (postmenopausia / riesgo FRAX),600,779,mujer,,Mujeres ≥65 años o Hombres ≥70 años: Solo si presentan riesgo incrementado según la herramienta FRAX. | Postmenopausia inmediata: Evaluación inicial de riesgo.,,,ACR / EULAR,Hoja 29 - Reumatologia!R6,false
+423,24,29,tamizaje_general,individualizar,Hombres 50-69 años (riesgo FRAX),600,839,hombre,,Mujeres ≥65 años o Hombres ≥70 años: Solo si presentan riesgo incrementado según la herramienta FRAX. | Postmenopausia inmediata: Evaluación inicial de riesgo.,,,ACR / EULAR,Hoja 29 - Reumatologia!R6,false
+424,24,29,tamizaje_general,recomendado,Mujeres >= 65 años,780,,mujer,,Mujeres ≥65 años y Hombres ≥70 años: Cada 2 a 5 años (según el resultado basal).,,,ACR / EULAR,Hoja 29 - Reumatologia!R7,false
+425,24,29,tamizaje_general,recomendado,Hombres >= 70 años,840,,hombre,,Mujeres ≥65 años y Hombres ≥70 años: Cada 2 a 5 años (según el resultado basal).,,,ACR / EULAR,Hoja 29 - Reumatologia!R7,false
+426,12,30,tamizaje_general,recomendado,Infancia y Adolescencia (0 a 17 años),0,215,todos,,Lactantes: En cada consulta de niño sano. | Escolares: Anual.,12,,AANS / CNS,Hoja 30 - Neurociru!R4,false
+427,23,30,tamizaje_general,recomendado,Adultos Jóvenes (18 a 39 años),216,479,todos,,En el chequeo médico preventivo general.,,,AANS / CNS,Hoja 30 - Neurociru!R5,false
+428,171,30,tamizaje_general,recomendado,Adultos de Mediana Edad (40 a 49 años),480,599,todos,,Cada 3 a 5 años (integrado a la evaluación cardiovascular).,48,,AANS / CNS,Hoja 30 - Neurociru!R7,false
+429,22,30,tamizaje_general,recomendado,Adultos Mayores de Mediana Edad (50 a 64 años),600,779,todos,,Anual (en la consulta de prevención primaria).,12,,AANS / CNS,Hoja 30 - Neurociru!R8,false
+430,22,30,tamizaje_general,recomendado,Adultos Mayores (≥65 años),780,,todos,,Anual.,12,,AANS / CNS,Hoja 30 - Neurociru!R9,false
+431,172,30,hereditario,individualizar,A partir de los 30 a 40 años (o 10 años antes de la edad del familiar más joven afectado). Se repite cada 5 a 10 años.,360,,todos,Antecedente familiar directo de Aneurisma Intracraneal ( ≥2 familiares de 1.er grado),A partir de los 30 a 40 años (o 10 años antes de la edad del familiar más joven afectado). Se repite cada 5 a 10 años.,,,AANS / CNS (protocolo hereditario),Hoja 30 - Neurociru!R12,false
+432,173,30,hereditario,individualizar,Inicio en la infancia o adolescencia (según el protocolo del síndrome específico) de forma periódica.,,,todos,"Síndromes Tumorales Hereditarios (Neurofibromatosis tipo 1 y 2, Enfermedad de Von Hippel-Lindau)",Inicio en la infancia o adolescencia (según el protocolo del síndrome específico) de forma periódica.,,,AANS / CNS (protocolo hereditario),Hoja 30 - Neurociru!R13,false
+433,172,30,hereditario,individualizar,A partir de los 30 años (para descartar aneurismas saculares asociados).,360,,todos,Enfermedad Poliquística Renal Autosómica Dominante (ADPKD),A partir de los 30 años (para descartar aneurismas saculares asociados).,,,AANS / CNS (protocolo hereditario),Hoja 30 - Neurociru!R14,false

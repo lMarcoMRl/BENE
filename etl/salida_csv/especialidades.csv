@@ -1,0 +1,31 @@
+id_especialidad,nombre,hoja_origen,tipo_protocolo,tiene_conflictos_en_cuarentena
+1,Ginecología y Obstetricia,Hoja 1 - Ginecologia,control_prenatal,false
+2,Pediatría,Hoja 2,tamizaje,true
+3,Oftalmología,Hoja 3,tamizaje,true
+4,Traumatología y Ortopedia,Hoja 4 - Traumatologia,tamizaje,false
+5,Cardiología,Hoja 5 - Cardiología,tamizaje,false
+6,Gastroenterología,Hoja 6 - Gastroenterología,tamizaje,true
+7,Urología,Hoja 7 - UROLOGÍA,tamizaje,false
+8,Anatomía Patológica,Hoja 8 - Anatomía Patologica,tamizaje,false
+9,Anestesiología,Hoja 9 - Anestesióloga,preoperatorio,true
+10,Angiología y Cirugía Vascular,"Hoja 10 - Angiologia, Cirugía V",tamizaje,false
+11,Cirugía Maxilofacial,Hoja 11 - Cirugía Maxilofacial,tamizaje,false
+12,Cirugía General,Hoja 12 - Cirugia General,tamizaje,true
+13,Coloproctología,Hoja 13 - Coloproctología,tamizaje,false
+14,Dermatología,Hoja 14 - Dermatologia,tamizaje,false
+15,Endocrinología,Hoja 15 - Endocrinologia,tamizaje,false
+16,Geriatría,Hoja 16 - Geriatría,tamizaje,false
+17,Nefrología,Hoja 17 - Nefrología,tamizaje,false
+18,Neumología,Hoja 18 - Neumología,tamizaje,false
+19,Neurología,Hoja 19 - Neurologia,tamizaje,false
+20,Otorrinolaringología,Hoja 20 - Otorrinolaringología,tamizaje,false
+21,Hematología,Hoja 21 - Hematologia,tamizaje,false
+22,Rehabilitación,Hoja 22 - Rehabilitación,cuarentena_total,true
+23,Medicina Paliativa,Hoja 23 - Medicina Paliativa,tamizaje,false
+24,Medicina de la Reproducción,Hoja 24 - Medicina de la reprod,tamizaje,false
+25,Audiología,Hoja 25 - Audiología,tamizaje,true
+26,Algología,Hoja 26 - Algología,tamizaje,false
+27,Cirugía de Tórax,Hoja 27 - Cirugia de tórax,tamizaje,true
+28,Medicina Familiar,Hoja 28 - Medicina Familiar,tamizaje,false
+29,Reumatología,Hoja 29 - Reumatologia,tamizaje,false
+30,Neurocirugía,Hoja 30 - Neurociru,tamizaje,true
